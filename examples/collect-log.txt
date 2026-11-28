@@ -1,5 +1,6 @@
-2026-11-28T16:52:35+00:00
-day 2026-11-28 7700 landed: ['AJT8641']
-trace a3defb from flighthome 499 points
+2026-11-28T23:39:18+00:00
+day 2026-11-28 7700 landed: ['AJT8641', 'SKW585K', 'N4631B']
+trace a05910 from flighthome 1025 points
+trace a5a73d from flighthome 527 points
 day 2026-11-27 7700 landed: ['TVF73LL']
-collect: 1 new tracks
+collect: 2 new tracks
