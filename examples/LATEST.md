@@ -1,24 +1,24 @@
 # Exemplos do robô de redes sociais
 
-Gerado a 24/11/2026 10:45 (hora de Lisboa) com dados reais. **Nada foi publicado.**
+Gerado a 30/11/2026 16:52 (hora de Lisboa) com dados reais. **Nada foi publicado.**
 
 ## SwimHeat — provas da semana
 - **Quando:** segunda-feira 19:00
 - **Onde:** Facebook + Instagram
-- **Imagem:** https://lusoapps.com/social/fotos/mariposa-prova.jpg ✅
+- **Imagem:** https://lusoapps.com/social/fotos/mariposa-frente.jpg ✅
 
-![imagem](https://lusoapps.com/social/fotos/mariposa-prova.jpg)
+![imagem](https://lusoapps.com/social/fotos/mariposa-frente.jpg)
 
 ```
-🏊 Esta semana no SwimHeat · seg 23–dom 29 nov
+🏊 Esta semana no SwimHeat · seg 30–dom 6 dez
 
 🇵🇹 Portugal
-• sex 27 nov · Mealhada — Campeonato Nacional Clubes 3ª Divisão (25m)
-• sáb 28–dom 29 nov · Mealhada — Campeonato Nacional Clubes 2ª Divisão (25m)
-• dom 29 nov · Coruche — 1º Torregi de Cadetes- 2ºTorneio de Cadetes (25m)
+• sex 4–dom 6 dez · Bragança — Torneio Zonal de Juvenis - Norte (25m)
+• sex 4–dom 6 dez · Leiria — Torneio Zonal de Juvenis - SUL (25m)
+• sáb 5–dom 6 dez · Lagoa — Torregri 1 - Torneio das Técnicas Alternadas (25m)
+• dom 6 dez · Torres Novas — IV Torneio Master Gil Paes (25m)
 
-🇪🇸 España
-• sáb 28–dom 29 nov · Gijón — V Copa de Clubes de Asturias Absoluta (25m)
+⏰ ter 1 dez: último dia para os mínimos do CN Juniores e Seniores (piscina curta)
 
 Segue o teu nadador ao vivo: provas, tempos, lugares e mínimos no telemóvel. Grátis.
 Sigue a tu nadador en directo · Follow your swimmer live.
@@ -30,19 +30,19 @@ Sigue a tu nadador en directo · Follow your swimmer live.
 ## SwimHeat — resumo de domingo
 - **Quando:** domingo 21:00
 - **Onde:** Facebook + Instagram
-- **Imagem:** https://lusoapps.com/social/fotos/mariposa-escuro.jpg ✅
+- **Imagem:** https://lusoapps.com/social/fotos/livres-pistas-vertical.jpg ✅
 - **Nota:** Só números, nunca nomes. 'Melhor tempo da época' compara com os tempos desta época que o SwimHeat tem (só Portugal).
 
-![imagem](https://lusoapps.com/social/fotos/mariposa-escuro.jpg)
+![imagem](https://lusoapps.com/social/fotos/livres-pistas-vertical.jpg)
 
 ```
-📊 O fim de semana em números · sáb 21–dom 22 nov
+📊 O fim de semana em números · sáb 28–dom 29 nov
 
-🇵🇹 8 provas (Braga, Bragança, Cantanhede, Castelo Branco, Guarda, Leiria, Sines, Vila Real de Santo António)
-   1224 nadadores · 95 clubes · 5292 tempos individuais
-   ⚡ 1026 vezes um nadador bateu o seu melhor tempo da época
-🇪🇸 4 competiciones (Barcelona, Logroño, Oviedo, Águilas)
-   1188 nadadores · 62 clubes · 2531 tiempos individuales
+🇵🇹 6 provas (Benedita, Caldas da Rainha, Coruche, Mealhada, Quarteira, Tabuaço)
+   1009 nadadores · 88 clubes · 2501 tempos individuais
+   ⚡ 237 vezes um nadador bateu o seu melhor tempo da época
+🇪🇸 4 competiciones (Cabrera de Mar, Gijón, Granollers, Palacio Deportes Cartagena)
+   581 nadadores · 63 clubes · 1497 tiempos individuales
 
 Todos os resultados, parciais e recordes pessoais na app. Grátis.
 Todos los resultados en la app · All results in the app.
@@ -54,24 +54,32 @@ Todos los resultados en la app · All results in the app.
 ## StormHome — avisos
 - **Quando:** todos os dias às 08:00 (só se houver laranja/vermelho ou ciclone)
 - **Onde:** Facebook + Instagram
-- **Imagem:** out/2026-11-24/stormhome.png
+- **Imagem:** out/2026-11-30/stormhome.png
 
-![imagem](../out/2026-11-24/stormhome.png)
+![imagem](../out/2026-11-30/stormhome.png)
 
 ```
-⚠️ Severe weather warnings in Europe · 24 Nov
+⚠️ Severe weather warnings in Europe · 30 Nov
 
-• Montenegro: 🟠 3 orange — wind
-• Spain: 🟠 3 orange — coastal
-• Italy: 🟠 2 orange — thunderstorms
-• Croatia: 🟠 1 orange — rain, wind
+• Greece: 🔴 4 red · 🟠 7 orange — cold, rain, thunderstorms, wind
+• Slovakia: 🟠 11 orange — cold
+• Germany: 🟠 8 orange — snow/ice
+• Serbia: 🟠 7 orange — cold
+• Bulgaria: 🟠 1 orange — snow/ice, wind
+• Croatia: 🟠 1 orange — wind
+• Cyprus: 🟠 1 orange — thunderstorms
+• Montenegro: 🟠 1 orange — wind
 (number of regions with a warning)
 
 🇵🇹 Avisos laranja e vermelhos na Europa hoje:
-• Montenegro: 🟠 3 — vento
-• Espanha: 🟠 3 — agitação marítima
-• Itália: 🟠 2 — trovoada
-• Croácia: 🟠 1 — chuva, vento
+• Grécia: 🔴 4 · 🟠 7 — chuva, frio, trovoada, vento
+• Eslováquia: 🟠 11 — frio
+• Alemanha: 🟠 8 — neve/gelo
+• Sérvia: 🟠 7 — frio
+• Bulgária: 🟠 1 — neve/gelo, vento
+• Croácia: 🟠 1 — vento
+• Chipre: 🟠 1 — trovoada
+• Montenegro: 🟠 1 — vento
 
 Official warnings on a live map, alerts for your area and your trip: stormhome.app (link in bio)
 Avisos oficiais no mapa e alertas para a tua zona e para a tua viagem.
@@ -81,27 +89,25 @@ Sources: MeteoAlarm (EUMETNET, CC BY 4.0), GDACS. Always follow your local autho
 #StormHome #weather #severeweather #meteo
 ```
 
-## FlightHome — aterragens de emergência (7700) de 2026-11-23
+## FlightHome — aterragens de emergência (7700) de 2026-11-29
 - **Quando:** todos os dias às 09:00 (só se houver casos)
 - **Onde:** Facebook + Instagram
-- **Imagem:** out/2026-11-23/flighthome.png
-- **Nota:** 23 aviões no registo do dia; 3 com 7700, vistos 2+ vezes e terminados a menos de 15 km de um aeroporto (1 com sinal perdido na aproximação = aterragem não confirmada). Casos militares só entram depois do fim. Percurso no mapa: completo. Fonte: Dados: adsb.lol (ODbL) / FlyItalyADSB (CC BY-SA 4.0).
+- **Imagem:** out/2026-11-29/flighthome.png
+- **Nota:** 8 aviões no registo do dia; 2 com 7700, vistos 2+ vezes e terminados a menos de 15 km de um aeroporto (1 com sinal perdido na aproximação = aterragem não confirmada). Casos militares só entram depois do fim. Percurso no mapa: completo. Fonte: Dados: adsb.lol (ODbL) / FlyItalyADSB (CC BY-SA 4.0).
 
-![imagem](../out/2026-11-23/flighthome.png)
+![imagem](../out/2026-11-29/flighthome.png)
 
 ```
-✈️ Emergency landings · 23 Nov 2026
+✈️ Emergency landings · 29 Nov 2026
 
-• NHZ790 (EC75) squawked 7700 and landed in Aberdeen (ABZ) — seen on the ground at 11:32 UTC
-• USC59 (LJ35) squawked 7700 and landed in Columbus (LCK) — seen on the ground at 18:33 UTC
-• AAL2471 (B738) squawked 7700 and was followed to the final approach to Cibao International Airport at 00:19 UTC — landing not confirmed
+• VIV1189 (Airbus A-320neo) squawked 7700 and landed at 05:20 UTC in Mexico City (MEX)
+• AFR57GB (Airbus A220-300) squawked 7700 and was followed to the final approach to Charles de Gaulle International Airport at 18:39 UTC — landing not confirmed
 
 Squawk 7700 asks air traffic control for priority — for medical, technical or precautionary reasons. We don't know the cause of each case.
 
-🇵🇹 Aterragens de emergência · 23 nov
-• NHZ790 (EC75) declarou 7700 e aterrou em Aberdeen (ABZ) — visto no chão às 11:32 UTC
-• USC59 (LJ35) declarou 7700 e aterrou em Columbus (LCK) — visto no chão às 18:33 UTC
-• AAL2471 (B738) declarou 7700 e foi seguido até à aproximação final a Cibao International Airport às 00:19 UTC — aterragem não confirmada
+🇵🇹 Aterragens de emergência · 29 nov
+• VIV1189 (A20N) declarou 7700 e aterrou às 05:20 UTC em Mexico City (MEX)
+• AFR57GB (BCS3) declarou 7700 e foi seguido até à aproximação final a Charles de Gaulle International Airport às 18:39 UTC — aterragem não confirmada
 O código 7700 pede prioridade ao controlo aéreo — por razões médicas, técnicas ou por precaução. Não sabemos a causa de cada caso.
 
 Follow flights live · Segue os voos ao vivo: flighthome.app (link in bio)
@@ -110,27 +116,5 @@ Dados: adsb.lol (ODbL) / FlyItalyADSB (CC BY-SA 4.0).
 #FlightHome #aviation #avgeek #squawk7700
 ```
 
-## FlightHome — aterragens de emergência (7700) de hoje, 2026-11-24 (até agora)
-- **Quando:** todos os dias às 09:00 (só se houver casos)
-- **Onde:** Facebook + Instagram
-- **Imagem:** out/2026-11-24/flighthome.png
-- **Nota:** 10 aviões no registo do dia; 1 com 7700, vistos 2+ vezes e terminados a menos de 15 km de um aeroporto (0 com sinal perdido na aproximação = aterragem não confirmada). Casos militares só entram depois do fim. Percurso no mapa: completo. Fonte: Dados: adsb.lol (ODbL) / FlyItalyADSB (CC BY-SA 4.0).
-
-![imagem](../out/2026-11-24/flighthome.png)
-
-```
-✈️ Emergency landings · 24 Nov 2026
-
-• RCH9202 (C17) squawked 7700 and landed at 06:41 UTC in Mildenhall (MHZ)
-
-Squawk 7700 asks air traffic control for priority — for medical, technical or precautionary reasons. We don't know the cause of each case.
-
-🇵🇹 Aterragens de emergência · 24 nov
-• RCH9202 (C17) declarou 7700 e aterrou às 06:41 UTC em Mildenhall (MHZ)
-O código 7700 pede prioridade ao controlo aéreo — por razões médicas, técnicas ou por precaução. Não sabemos a causa de cada caso.
-
-Follow flights live · Segue os voos ao vivo: flighthome.app (link in bio)
-Dados: adsb.lol (ODbL) / FlyItalyADSB (CC BY-SA 4.0).
-
-#FlightHome #aviation #avgeek #squawk7700
-```
+## FlightHome — aterragens de emergência (7700) de hoje, 2026-11-30 (até agora)
+_Hoje não publicaria nada (sem conteúdo para este tipo de publicação)._
