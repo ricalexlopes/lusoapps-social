@@ -1,4 +1,5 @@
-2026-11-29T16:55:53+00:00
-day 2026-11-29 7700 landed: ['VIV1189']
-day 2026-11-28 7700 landed: ['AJT8641', 'SKW585K', 'N4631B']
-collect: 0 new tracks
+2026-11-30T00:09:12+00:00
+day 2026-11-30 7700 landed: []
+day 2026-11-29 7700 landed: ['VIV1189', 'AFR57GB']
+trace 39e683 from flighthome 797 points
+collect: 1 new tracks
