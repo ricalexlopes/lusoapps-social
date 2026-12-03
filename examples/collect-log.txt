@@ -1,9 +1,7 @@
-2026-12-02T10:48:34+00:00
-day 2026-12-02 7700 landed: ['SWA2359', 'CFS44']
-trace abadc0 from flighthome 449 points
-trace ad23f4 from flighthome 154 points
-day 2026-12-01 7700 landed: ['PDT6084', 'SKW572U', 'SAVAGE92', 'UAX68', 'HG02']
-trace 407e66 no points 
-trace 400ef3 from flighthome 575 points
-trace 3f558a no points 
-collect: 3 new tracks
+2026-12-03T15:02:53+00:00
+day 2026-12-03 7700 landed: ['AJT4411']
+trace a3defb from flighthome 216 points
+day 2026-12-02 7700 landed: ['SWA2359', 'CFS44', 'UAQ01', 'CMMNDO50']
+trace 400ef3 no points 
+trace 43c06e no points 
+collect: 1 new tracks
