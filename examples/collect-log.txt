@@ -1,7 +1,5 @@
-2026-12-03T15:02:53+00:00
+2026-12-04T08:56:12+00:00
+day 2026-12-04 7700 landed: ['VTM288']
+trace 0d0af2 from flighthome 330 points
 day 2026-12-03 7700 landed: ['AJT4411']
-trace a3defb from flighthome 216 points
-day 2026-12-02 7700 landed: ['SWA2359', 'CFS44', 'UAQ01', 'CMMNDO50']
-trace 400ef3 no points 
-trace 43c06e no points 
 collect: 1 new tracks
