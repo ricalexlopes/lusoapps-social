@@ -1,6 +1,5 @@
-2026-12-04T19:02:18+00:00
-day 2026-12-04 7700 landed: ['VTM288', 'N4516X', 'EMB12']
-trace a57913 from flighthome 180 points
-trace a5e850 from flighthome 381 points
-day 2026-12-03 7700 landed: ['AJT4411']
-collect: 2 new tracks
+2026-12-05T02:26:04+00:00
+day 2026-12-05 7700 landed: []
+day 2026-12-04 7700 landed: ['VTM288', 'N4516X', 'EMB12', 'N2143J']
+trace a1cb28 from flighthome 312 points
+collect: 1 new tracks
