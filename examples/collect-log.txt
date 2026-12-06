@@ -1,5 +1,5 @@
-2026-12-05T21:53:22+00:00
-day 2026-12-05 7700 landed: ['ROLER27']
-trace adfe89 from flighthome 551 points
-day 2026-12-04 7700 landed: ['VTM288', 'N4516X', 'EMB12', 'N2143J']
+2026-12-06T03:14:14+00:00
+day 2026-12-06 7700 landed: []
+day 2026-12-05 7700 landed: ['ROLER27', 'EZY58DM']
+trace 4082ab from flighthome 747 points
 collect: 1 new tracks
