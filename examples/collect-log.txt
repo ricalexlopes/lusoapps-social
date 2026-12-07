@@ -1,4 +1,5 @@
-2026-12-07T03:27:41+00:00
-day 2026-12-07 7700 landed: []
+2026-12-07T15:14:24+00:00
+day 2026-12-07 7700 landed: ['N2143J']
+trace a1cb28 from flighthome 188 points
 day 2026-12-06 7700 landed: ['AFR500', 'DLH504', 'BAW892', 'N961NX', 'SHT12Q']
-collect: 0 new tracks
+collect: 1 new tracks
