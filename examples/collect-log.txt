@@ -1,8 +1,4 @@
-2026-12-06T21:51:06+00:00
+2026-12-07T03:27:41+00:00
+day 2026-12-07 7700 landed: []
 day 2026-12-06 7700 landed: ['AFR500', 'DLH504', 'BAW892', 'N961NX', 'SHT12Q']
-trace 3c6719 from flighthome 919 points
-trace 405455 from flighthome 472 points
-trace ad611f from flighthome 233 points
-trace 406532 from flighthome 101 points
-day 2026-12-05 7700 landed: ['ROLER27', 'EZY58DM']
-collect: 4 new tracks
+collect: 0 new tracks
