@@ -1,7 +1,6 @@
-2026-12-08T05:00:02+00:00
-day 2026-12-08 7700 landed: []
+2026-12-08T18:18:22+00:00
+day 2026-12-08 7700 landed: ['9ADWA', 'TARTN29']
+trace 501db3 from flighthome 452 points
+trace 43c6f9 from flighthome 1675 points
 day 2026-12-07 7700 landed: ['N2143J', 'GCTCG', 'DLH490', 'TCF615']
-trace 400d03 from flighthome 279 points
-trace 3c64f7 from flighthome 1041 points
-trace a801e0 from flighthome 1766 points
-collect: 3 new tracks
+collect: 2 new tracks
