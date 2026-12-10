@@ -1,6 +1,5 @@
-2026-12-09T20:52:25+00:00
-day 2026-12-09 7700 landed: ['NPT1B', 'AAL1049', 'TGW43']
-trace ac77d3 from flighthome 621 points
-trace 76bd4b from flighthome 431 points
-day 2026-12-08 7700 landed: ['9ADWA', 'TARTN29']
-collect: 2 new tracks
+2026-12-10T10:22:54+00:00
+day 2026-12-10 7700 landed: []
+day 2026-12-09 7700 landed: ['NPT1B', 'AAL1049', 'TGW43', 'THY12E']
+trace 4bb1a6 from flighthome 329 points
+collect: 1 new tracks
