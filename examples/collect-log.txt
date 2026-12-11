@@ -1,5 +1,5 @@
-2026-12-10T10:22:54+00:00
-day 2026-12-10 7700 landed: []
-day 2026-12-09 7700 landed: ['NPT1B', 'AAL1049', 'TGW43', 'THY12E']
-trace 4bb1a6 from flighthome 329 points
+2026-12-11T05:51:08+00:00
+day 2026-12-11 7700 landed: []
+day 2026-12-10 7700 landed: ['SUT5945']
+trace c03d75 from flighthome 144 points
 collect: 1 new tracks
