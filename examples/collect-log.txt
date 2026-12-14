@@ -1,6 +1,6 @@
-2026-12-13T23:45:17+00:00
-day 2026-12-13 7700 landed: ['ELY027', 'WIF4HF']
-trace 738075 from flighthome 555 points
-trace 4785bd from flighthome 105 points
-day 2026-12-12 7700 landed: []
-collect: 2 new tracks
+2026-12-14T13:59:08+00:00
+day 2026-12-14 7700 landed: ['FFT3046']
+trace a3a8ef from flighthome 274 points
+day 2026-12-13 7700 landed: ['ELY027', 'WIF4HF', 'UAL477']
+trace a0e6c4 no points 
+collect: 1 new tracks
