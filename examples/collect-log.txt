@@ -1,8 +1,5 @@
-2026-12-16T05:55:25+00:00
-day 2026-12-16 7700 landed: ['ENY3347']
-trace a21c4c from flighthome 758 points
+2026-12-16T17:11:32+00:00
+day 2026-12-16 7700 landed: ['ENY3347', 'UAA100']
+trace 400ea8 from flighthome 765 points
 day 2026-12-15 7700 landed: ['N935AM', 'UAH81', 'USC59', 'DAL2063']
-trace 400edd from flighthome 991 points
-trace aa3f6b from flighthome 530 points
-trace a91616 from flighthome 1163 points
-collect: 4 new tracks
+collect: 1 new tracks
