@@ -1,5 +1,4 @@
-2026-12-18T12:40:30+00:00
+2026-12-18T18:52:25+00:00
 day 2026-12-18 7700 landed: ['JBU7']
-trace a4c96c from flighthome 317 points
 day 2026-12-17 7700 landed: ['N68G']
-collect: 1 new tracks
+collect: 0 new tracks
