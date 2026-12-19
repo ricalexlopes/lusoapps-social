@@ -1,5 +1,4 @@
-2026-12-19T05:06:13+00:00
+2026-12-19T11:59:39+00:00
 day 2026-12-19 7700 landed: []
 day 2026-12-18 7700 landed: ['JBU7', 'GR01', 'EZY78DM']
-trace 4073a0 from flighthome 1564 points
-collect: 1 new tracks
+collect: 0 new tracks
