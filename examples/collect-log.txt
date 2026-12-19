@@ -1,4 +1,6 @@
-2026-12-19T17:00:23+00:00
-day 2026-12-19 7700 landed: []
+2026-12-19T21:14:25+00:00
+day 2026-12-19 7700 landed: ['QXE2278', 'EXS38X']
+trace a8e49a from flighthome 577 points
+trace 407c6d from flighthome 990 points
 day 2026-12-18 7700 landed: ['JBU7', 'GR01', 'EZY78DM']
-collect: 0 new tracks
+collect: 2 new tracks
