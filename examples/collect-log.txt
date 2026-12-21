@@ -1,4 +1,8 @@
-2026-12-20T23:31:15+00:00
-day 2026-12-20 7700 landed: []
-day 2026-12-19 7700 landed: ['QXE2278', 'EXS38X', 'RA73724']
-collect: 0 new tracks
+2026-12-21T05:34:35+00:00
+day 2026-12-21 7700 landed: ['EDV5327', 'RPA5620', 'PAL426']
+trace accf1c from flighthome 602 points
+trace a1b449 from flighthome 1741 points
+trace 7583a8 from flighthome 1486 points
+day 2026-12-20 7700 landed: ['JIA5038']
+trace a6dc08 from flighthome 1147 points
+collect: 4 new tracks
