@@ -1,6 +1,4 @@
-2026-12-23T17:14:47+00:00
+2026-12-23T22:53:48+00:00
 day 2026-12-23 7700 landed: ['GTEMP', 'UAL949']
-trace 401885 from flighthome 420 points
-trace a1bfac from flighthome 986 points
 day 2026-12-22 7700 landed: ['DINOCO1']
-collect: 2 new tracks
+collect: 0 new tracks
