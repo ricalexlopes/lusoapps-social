@@ -1,4 +1,5 @@
-2026-12-24T13:48:38+00:00
-day 2026-12-24 7700 landed: []
+2026-12-24T19:58:17+00:00
+day 2026-12-24 7700 landed: ['REECNAA']
+trace 346105 from flighthome 14 points
 day 2026-12-23 7700 landed: ['GTEMP', 'UAL949', 'WZZ4061']
-collect: 0 new tracks
+collect: 1 new tracks
