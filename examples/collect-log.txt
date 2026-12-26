@@ -1,4 +1,5 @@
-2026-12-26T05:49:02+00:00
-day 2026-12-26 7700 landed: []
+2026-12-26T12:57:57+00:00
+day 2026-12-26 7700 landed: ['BAW971']
+trace 4009db from flighthome 352 points
 day 2026-12-25 7700 landed: ['AEA1083']
-collect: 0 new tracks
+collect: 1 new tracks
