@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Publish the posts placed in approved/ to the brand's Facebook page and its linked Instagram account.
 
-Each approved/<name>.json is a post (brand, text, image or image_url). After publishing, approved/<name>.result.json
+Each approved/<name>.json is a post (brand, text, image or image_url; optional "networks": ["facebook"] to skip Instagram). After publishing, approved/<name>.result.json
 records the post ids (never the keys). A post that already has a result file is never published again.
 
 Keys come from the environment only (FB_TOKEN_SWIMHEAT, FB_TOKEN_FLIGHTHOME, FB_TOKEN_STORMHOME) and are never printed.
@@ -37,7 +37,9 @@ def publish(post, token):
     res = {"page": me.get("name"), "published_at": dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds")}
     fb = call("POST", f"{page_id}/photos", token, url=image, caption=post["text"], published="true")
     res["facebook_post_id"] = fb.get("post_id") or fb.get("id")
-    if ig.get("id"):
+    if "instagram" not in post.get("networks", ["facebook", "instagram"]):
+        res["instagram"] = "not asked (Facebook only)"
+    elif ig.get("id"):
         c = call("POST", f"{ig['id']}/media", token, image_url=image, caption=post["text"])
         for _ in range(20):
             st = call("GET", c["id"], token, fields="status_code").get("status_code")
