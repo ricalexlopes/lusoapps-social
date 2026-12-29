@@ -6,12 +6,11 @@ on:
   workflow_dispatch:
     inputs:
       mode: { description: "test or window", default: "test" }
-      region: { description: "beijing | london | newyork | la (window only)", default: "" }
+      region: { description: "sydney | tokyo | london | newyork | la (window only)", default: "" }
       probe: { description: "probe specs name:lat,lon;lat,lon ...", default: "" }
   schedule:
     - cron: "31 10 * * *"   # Sydney midnight 13:00 UTC
     - cron: "31 12 * * *"   # Tokyo midnight 15:00 UTC
-    - cron: "31 13 * * *"   # Beijing midnight 16:00 UTC
     - cron: "31 21 * * *"   # London midnight 00:00 UTC
     - cron: "31 2 * * *"    # New York midnight 05:00 UTC
     - cron: "31 5 * * *"    # Los Angeles midnight 08:00 UTC
@@ -35,7 +34,6 @@ jobs:
           case "$SCHED" in
             "31 10 * * *") python robot/nye.py window sydney ;;
             "31 12 * * *") python robot/nye.py window tokyo ;;
-            "31 13 * * *") python robot/nye.py window beijing ;;
             "31 21 * * *") python robot/nye.py window london ;;
             "31 2 * * *")  python robot/nye.py window newyork ;;
             "31 5 * * *")  python robot/nye.py window la ;;

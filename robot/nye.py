@@ -14,10 +14,6 @@ UA = {"User-Agent": "lusoapps-social nye (+https://flighthome.app)"}
 
 # centres of 250 NM circles; midnight in UTC; days (UTC date of that midnight) -> label
 REGIONS = {
-    "beijing": {"name": "Beijing time (UTC+8)", "mid_utc_hour": 16,
-                "days": {"2026-12-30": "eve", "2026-12-31": "nye"},
-                "c": [(39.9, 116.4), (37.5, 112.5), (41.8, 121.0), (36.2, 118.2), (31.2, 121.5),
-                      (30.6, 104.1), (23.4, 113.3), (34.3, 108.9), (45.7, 126.6)]},
     "sydney": {"name": "Sydney time (UTC+11)", "mid_utc_hour": 13,
                "days": {"2026-12-30": "eve", "2026-12-31": "nye"},
                "c": [(-33.9, 151.2), (-37.8, 144.9), (-35.3, 149.1), (-42.9, 147.3), (-32.9, 151.7)]},
