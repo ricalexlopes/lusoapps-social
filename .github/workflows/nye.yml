@@ -9,6 +9,8 @@ on:
       region: { description: "beijing | london | newyork | la (window only)", default: "" }
       probe: { description: "probe specs name:lat,lon;lat,lon ...", default: "" }
   schedule:
+    - cron: "47 11 * * *"   # Sydney midnight 13:00 UTC
+    - cron: "47 13 * * *"   # Tokyo midnight 15:00 UTC
     - cron: "47 14 * * *"   # Beijing midnight 16:00 UTC
     - cron: "47 22 * * *"   # London midnight 00:00 UTC
     - cron: "47 3 * * *"    # New York midnight 05:00 UTC
@@ -31,6 +33,8 @@ jobs:
           PROBE: ${{ github.event.inputs.probe }}
         run: |
           case "$SCHED" in
+            "47 11 * * *") python robot/nye.py window sydney ;;
+            "47 13 * * *") python robot/nye.py window tokyo ;;
             "47 14 * * *") python robot/nye.py window beijing ;;
             "47 22 * * *") python robot/nye.py window london ;;
             "47 3 * * *")  python robot/nye.py window newyork ;;
