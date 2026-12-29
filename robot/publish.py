@@ -30,7 +30,45 @@ def call(method, path, token, **params):
             err = {}
         raise RuntimeError(f"Graph API {e.code}: {err.get('message', '')[:200]} (code {err.get('code')})") from None
 
+def wait_ig(cid, token):
+    for _ in range(20):
+        st = call("GET", cid, token, fields="status_code").get("status_code")
+        if st == "FINISHED":
+            return
+        if st == "ERROR":
+            raise RuntimeError("Instagram could not process the image")
+        time.sleep(3)
+
+def publish_album(post, token):
+    """Several images in one post (Facebook multi-photo post + Instagram carousel). post["images"]: repo paths, in order."""
+    urls = [RAW + p for p in post["images"]]
+    me = call("GET", "me", token, fields="id,name,instagram_business_account{id,username}")
+    page_id, ig = me["id"], (me.get("instagram_business_account") or {})
+    res = {"page": me.get("name"), "published_at": dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds")}
+    ids = [call("POST", f"{page_id}/photos", token, url=u, published="false")["id"] for u in urls]
+    params = {"message": post["text"]}
+    for i, x in enumerate(ids):
+        params[f"attached_media[{i}]"] = json.dumps({"media_fbid": x})
+    fb = call("POST", f"{page_id}/feed", token, **params)
+    res["facebook_post_id"] = fb.get("id")
+    if "instagram" not in post.get("networks", ["facebook", "instagram"]):
+        res["instagram"] = "not asked (Facebook only)"
+    elif ig.get("id"):
+        kids = []
+        for u in urls:
+            c = call("POST", f"{ig['id']}/media", token, image_url=u, is_carousel_item="true")
+            wait_ig(c["id"], token); kids.append(c["id"])
+        c = call("POST", f"{ig['id']}/media", token, media_type="CAROUSEL", children=",".join(kids), caption=post["text"])
+        wait_ig(c["id"], token)
+        m = call("POST", f"{ig['id']}/media_publish", token, creation_id=c["id"])
+        res["instagram"] = ig.get("username"); res["instagram_media_id"] = m.get("id")
+    else:
+        res["instagram"] = "no Instagram account linked to the page"
+    return res
+
 def publish(post, token):
+    if len(post.get("images") or []) > 1:
+        return publish_album(post, token)
     image = post.get("image_url") or (RAW + post["image"])
     me = call("GET", "me", token, fields="id,name,instagram_business_account{id,username}")
     page_id, ig = me["id"], (me.get("instagram_business_account") or {})

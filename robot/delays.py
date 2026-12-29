@@ -6,7 +6,7 @@ adds the weather reported at the delayed airports, and writes a DRAFT (image + E
   out/delays/<stamp>.png, examples/delays-latest.md, examples/delays-latest.json
 Publishes nothing. The weather line only says what the airport reports; it never claims it is the cause.
 """
-import csv, io, json, os, sys, time, urllib.request
+import csv, io, json, math, os, sys, time, urllib.request
 from datetime import datetime, timezone
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
@@ -33,7 +33,79 @@ def airports():
         icao = r.get("icao_code") or r.get("gps_code") or r.get("ident")
         if icao and len(icao) == 4:
             out[icao] = (r["name"], r.get("municipality") or "", r.get("iso_country") or "", r.get("iata_code") or "")
+            try: POS[icao] = (float(r["latitude_deg"]), float(r["longitude_deg"]))
+            except (KeyError, ValueError): pass
     return out
+
+POS = {}  # ICAO -> (lat, lon)
+# zoom boxes (lon0, lon1, lat0, lat1) for the second map: the region of the most delayed airport
+BOXES = {"Europe": (-13, 33, 34, 62), "North America": (-127, -65, 23, 51), "East Asia": (98, 146, 0, 45),
+         "Middle East & India": (32, 90, 8, 40), "South America": (-82, -34, -40, 8), "Oceania": (110, 180, -48, -8)}
+
+def level(med):
+    return "#C0392B" if med >= 30 else ("#F39C12" if med >= 15 else "#1E9E5A")  # same levels as the app (red = 30 min+)
+
+def delay_map(rows, ap, when, out_path):
+    """Map image: every busy airport as a dot coloured by its typical delay; world on top, the worst region below."""
+    from cards import _outlines
+    from matplotlib.patches import Polygon
+    land, borders = _outlines()
+    worst = sorted(rows, key=lambda r: -r["med"])
+    w0 = next((r for r in worst if r["icao"] in POS), None)
+    box_name = None
+    if w0:
+        la, lo = POS[w0["icao"]]
+        for n, (x0, x1, y0, y1) in BOXES.items():
+            if x0 <= lo <= x1 and y0 <= la <= y1: box_name = n; break
+    fig = _fig(FH["paper"])
+    hd = fig.add_axes([0, 0.86, 1, 0.14]); hd.axis("off"); hd.set_xlim(0, 1); hd.set_ylim(0, 1)
+    hd.add_patch(FancyBboxPatch((0, 0), 1, 1, boxstyle="square,pad=0", color=FH["navy"]))
+    hd.text(0.06, 0.66, "FlightHome", color="white", fontsize=30, fontweight="bold", va="center")
+    hd.text(0.06, 0.27, "Airport delays right now", color="#FFD8C2", fontsize=21, fontweight="bold", va="center")
+    hd.text(0.94, 0.66, when, color="white", fontsize=14, ha="right", va="center")
+    def draw(rect, x0, x1, y0, y1, title, labels):
+        ax = fig.add_axes(rect); ax.set_facecolor(FH["water"])
+        ax.set_xlim(x0, x1); ax.set_ylim(y0, y1); ax.set_xticks([]); ax.set_yticks([])
+        k = max(math.cos(math.radians((y0 + y1) / 2)), 0.3); ax.set_aspect(1 / k, adjustable="box")
+        for sp in ax.spines.values(): sp.set_color(FH["line"])
+        for ring in land:
+            xs = [p[0] for p in ring]; ys = [p[1] for p in ring]
+            if max(xs) < x0 - 5 or min(xs) > x1 + 5 or max(ys) < y0 - 5 or min(ys) > y1 + 5: continue
+            ax.add_patch(Polygon(ring, closed=True, facecolor="white", edgecolor="#AFC4D3", linewidth=0.6))
+        for ln in borders:
+            xs = [p[0] for p in ln]; ys = [p[1] for p in ln]
+            if max(xs) < x0 or min(xs) > x1 or max(ys) < y0 or min(ys) > y1: continue
+            ax.plot(xs, ys, color="#D5DEE6", linewidth=0.5, zorder=2)
+        pts = sorted([r for r in rows if r["icao"] in POS], key=lambda r: r["med"])  # red on top
+        big = (x1 - x0) < 120
+        for r in pts:
+            la, lo = POS[r["icao"]]
+            if not (x0 <= lo <= x1 and y0 <= la <= y1): continue
+            sz = (40 if big else 14) + min(r["n"], 300) * (0.5 if big else 0.15)
+            ax.scatter([lo], [la], s=sz, color=level(r["med"]), edgecolors="white", linewidths=1 if big else 0.5, zorder=4)
+        for r in labels:
+            la, lo = POS[r["icao"]]
+            if not (x0 <= lo <= x1 and y0 <= la <= y1): continue
+            right = lo > x0 + 0.62 * (x1 - x0)
+            ax.annotate(f"{label(r['icao'], ap)[0]}  +{r['med']} min", (lo, la), xytext=(-10 if right else 10, 8), textcoords="offset points",
+                        ha="right" if right else "left",
+                        fontsize=13, fontweight="bold", color=FH["navy"], zorder=6,
+                        bbox=dict(boxstyle="round,pad=0.25", fc="white", ec=FH["line"]))
+        ax.text(0.015, 0.97, title, transform=ax.transAxes, fontsize=15, fontweight="bold", color=FH["navy"], va="top",
+                bbox=dict(boxstyle="round,pad=0.3", fc="white", ec="none", alpha=0.9))
+    if box_name:
+        draw([0.03, 0.55, 0.94, 0.29], -170, 180, -50, 72, "World", [])
+        x0, x1, y0, y1 = BOXES[box_name]
+        draw([0.03, 0.13, 0.94, 0.40], x0, x1, y0, y1, box_name, [r for r in worst[:3] if r["med"] >= 15])
+    else:
+        draw([0.03, 0.2, 0.94, 0.62], -170, 180, -50, 72, "World", [r for r in worst[:3] if r["med"] >= 15])
+    lg = fig.add_axes([0.03, 0.02, 0.94, 0.1]); lg.axis("off"); lg.set_xlim(0, 1); lg.set_ylim(0, 1)
+    for i, (c, t) in enumerate([("#1E9E5A", "under 15 min"), ("#F39C12", "15–29 min"), ("#C0392B", "30 min or more")]):
+        lg.scatter([0.03 + i * 0.25], [0.78], s=160, color=c, edgecolors="white"); lg.text(0.055 + i * 0.25, 0.78, t, fontsize=14, color=FH["navy"], va="center")
+    lg.text(0.03, 0.36, "flighthome.app", color=FH["orange"], fontsize=20, fontweight="bold", va="center")
+    lg.text(0.97, 0.36, "Typical departure delay · busy airports", color=FH["muted"], fontsize=12, ha="right", va="center")
+    lg.text(0.97, 0.06, "Delay data: AeroDataBox · Map: Natural Earth", color=FH["muted"], fontsize=10, ha="right", va="center")
+    fig.savefig(out_path, dpi=100, facecolor=fig.get_facecolor()); plt.close(fig)
 
 WX = [("TS", "thunderstorms", "trovoada"), ("FZ", "freezing conditions", "gelo"), ("SN", "snow", "neve"),
       ("GR", "hail", "granizo"), ("FG", "fog", "nevoeiro"), ("BR", "mist", "neblina"), ("RA", "rain", "chuva"),
@@ -110,6 +182,8 @@ def main():
         arr = a.get("arr") or {}
         rows.append({"icao": a["icao"], "n": dep["n"], "med": dep["med"], "cx": dep.get("cx") or 0,
                      "amed": arr.get("med"), "idx": dep.get("idx")})
+    maprows = [{"icao": a["icao"], "n": (a.get("dep") or {}).get("n") or 0, "med": (a.get("dep") or {}).get("med")}
+               for a in d.get("a", []) if ((a.get("dep") or {}).get("n") or 0) >= 20 and (a.get("dep") or {}).get("med") is not None]
     if len(rows) < 10:
         print("too few busy airports in the data:", len(rows)); return None
     worst = sorted(rows, key=lambda r: -r["med"])[:5]
@@ -154,6 +228,8 @@ def main():
     ax.text(0.06, 0.035, f"Typical (median) departure delay, busy airports ({MIN_FLIGHTS}+ departures). "
             "Delay data: AeroDataBox · Weather: METAR (aviationweather.gov)", color=FH["muted"], fontsize=10, va="center")
     fig.savefig(os.path.join(ROOT, img), dpi=100, facecolor=fig.get_facecolor()); plt.close(fig)
+    mapimg = img.replace(".png", "_map.png")
+    delay_map(maprows, ap, when, os.path.join(ROOT, mapimg))
     # ---- text (EN first, then PT)
     def line_en(r):
         lab, _ = label(r["icao"], ap); s = f"• {lab}: departures +{r['med']} min typical"
@@ -178,10 +254,10 @@ def main():
            "Sem mau tempo relevante nos aeroportos com mais atrasos — os atrasos propagam-se pela rede. ") +
           "Vê os quadros e atrasos de qualquer aeroporto ao vivo na FlightHome — flighthome.app")
     text = en + "\n\n" + pt + "\n\nDelay data: AeroDataBox · Weather: METAR"
-    draft = {"brand": "flighthome", "image": img, "text": text, "data": {"utc": stamp.isoformat(timespec="minutes"),
+    draft = {"brand": "flighthome", "image": mapimg, "images": [mapimg, img], "text": text, "data": {"utc": stamp.isoformat(timespec="minutes"),
              "min_flights": MIN_FLIGHTS, "worst": worst, "best": best, "busy_airports": len(rows)}}
     json.dump(draft, open(os.path.join(ROOT, "examples", "delays-latest.json"), "w"), ensure_ascii=False, indent=1)
-    open(os.path.join(ROOT, "examples", "delays-latest.md"), "w").write(f"# Delays draft {when}\n\n![]({'../' + img})\n\n```\n{text}\n```\n")
+    open(os.path.join(ROOT, "examples", "delays-latest.md"), "w").write(f"# Delays draft {when}\n\n![]({'../' + mapimg})\n\n![]({'../' + img})\n\n```\n{text}\n```\n")
     print(text)
     return {"draft": draft, "rows": rows, "stamp": stamp}
 
@@ -211,8 +287,9 @@ def auto(kind):
         if go: st["extra_day"] = now.strftime("%Y-%m-%d")
     print("post:", go, "| hours since last:", round(hours, 1))
     if not go:
-        try: os.remove(os.path.join(ROOT, res["draft"]["image"]))  # no post -> keep the repository small
-        except OSError: pass
+        for f in res["draft"]["images"]:  # no post -> keep the repository small
+            try: os.remove(os.path.join(ROOT, f))
+            except OSError: pass
         if kind == "check": json.dump(st, open(STATE, "w"), indent=1)
         return 0
     name = "approved/delays-" + res["stamp"].strftime("%Y%m%d-%H%M") + ".json"
