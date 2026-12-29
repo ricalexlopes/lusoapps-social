@@ -1,4 +1,5 @@
-2026-12-29T12:28:45+00:00
-day 2026-12-29 7700 landed: []
+2026-12-29T21:11:27+00:00
+day 2026-12-29 7700 landed: ['FFAB123']
+trace ae2bf3 from flighthome 2 points
 day 2026-12-28 7700 landed: ['UCA4262']
-collect: 0 new tracks
+collect: 1 new tracks
