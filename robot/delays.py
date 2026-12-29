@@ -96,6 +96,10 @@ def label(icao, ap):
 
 def main():
     d = get(f"{SITE}/api/wdelays")
+    age = (time.time() * 1000 - (d.get("t") or 0)) / 60000
+    print(f"delay data age: {age:.0f} min, airports: {len(d.get('a', []))}")
+    if age > 90:
+        print("delay data is old — no draft"); return None
     ap = airports()
     rows = []
     for a in d.get("a", []):
