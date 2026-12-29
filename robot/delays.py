@@ -45,18 +45,18 @@ BOXES = {"Europe": (-13, 33, 34, 62), "North America": (-127, -65, 23, 51), "Eas
 def level(med):
     return "#C0392B" if med >= 30 else ("#F39C12" if med >= 15 else "#1E9E5A")  # same levels as the app (red = 30 min+)
 
-def delay_map(rows, ap, when, out_path):
+def delay_map(rows, ap, when, out_path, focus=None):
     """Map image: every busy airport as a dot coloured by its typical delay; world on top, the worst region below."""
     from cards import _outlines
     from matplotlib.patches import Polygon
     land, borders = _outlines()
-    worst = sorted(rows, key=lambda r: -r["med"])
-    w0 = next((r for r in worst if r["icao"] in POS), None)
-    box_name = None
-    if w0:
-        la, lo = POS[w0["icao"]]
-        for n, (x0, x1, y0, y1) in BOXES.items():
-            if x0 <= lo <= x1 and y0 <= la <= y1: box_name = n; break
+    worst = [r for r in (focus or sorted(rows, key=lambda r: -r["med"])) if r["icao"] in POS]
+    def inbox(r, b):
+        la, lo = POS[r["icao"]]; x0, x1, y0, y1 = BOXES[b]; return x0 <= lo <= x1 and y0 <= la <= y1
+    box_name = next((b for b in BOXES if worst and inbox(worst[0], b)), None)
+    if not box_name:  # the region with the most delayed airports (orange/red); Europe when nothing stands out
+        score = {b: sum(1 for r in rows if r["icao"] in POS and r["med"] >= 15 and inbox(r, b)) for b in BOXES}
+        box_name = max(score, key=score.get) if max(score.values()) else "Europe"
     fig = _fig(FH["paper"])
     hd = fig.add_axes([0, 0.86, 1, 0.14]); hd.axis("off"); hd.set_xlim(0, 1); hd.set_ylim(0, 1)
     hd.add_patch(FancyBboxPatch((0, 0), 1, 1, boxstyle="square,pad=0", color=FH["navy"]))
@@ -93,12 +93,9 @@ def delay_map(rows, ap, when, out_path):
                         bbox=dict(boxstyle="round,pad=0.25", fc="white", ec=FH["line"]))
         ax.text(0.015, 0.97, title, transform=ax.transAxes, fontsize=15, fontweight="bold", color=FH["navy"], va="top",
                 bbox=dict(boxstyle="round,pad=0.3", fc="white", ec="none", alpha=0.9))
-    if box_name:
-        draw([0.03, 0.55, 0.94, 0.29], -170, 180, -50, 72, "World", [])
-        x0, x1, y0, y1 = BOXES[box_name]
-        draw([0.03, 0.13, 0.94, 0.40], x0, x1, y0, y1, box_name, [r for r in worst[:3] if r["med"] >= 15])
-    else:
-        draw([0.03, 0.2, 0.94, 0.62], -170, 180, -50, 72, "World", [r for r in worst[:3] if r["med"] >= 15])
+    draw([0.03, 0.55, 0.94, 0.29], -170, 180, -50, 72, "World", [])
+    x0, x1, y0, y1 = BOXES[box_name]
+    draw([0.03, 0.13, 0.94, 0.40], x0, x1, y0, y1, box_name, [r for r in worst[:3] if r["med"] >= 15])
     lg = fig.add_axes([0.03, 0.02, 0.94, 0.1]); lg.axis("off"); lg.set_xlim(0, 1); lg.set_ylim(0, 1)
     for i, (c, t) in enumerate([("#1E9E5A", "under 15 min"), ("#F39C12", "15–29 min"), ("#C0392B", "30 min or more")]):
         lg.scatter([0.03 + i * 0.25], [0.78], s=160, color=c, edgecolors="white"); lg.text(0.055 + i * 0.25, 0.78, t, fontsize=14, color=FH["navy"], va="center")
@@ -229,7 +226,7 @@ def main():
             "Delay data: AeroDataBox · Weather: METAR (aviationweather.gov)", color=FH["muted"], fontsize=10, va="center")
     fig.savefig(os.path.join(ROOT, img), dpi=100, facecolor=fig.get_facecolor()); plt.close(fig)
     mapimg = img.replace(".png", "_map.png")
-    delay_map(maprows, ap, when, os.path.join(ROOT, mapimg))
+    delay_map(maprows, ap, when, os.path.join(ROOT, mapimg), focus=worst)
     # ---- text (EN first, then PT)
     def line_en(r):
         lab, _ = label(r["icao"], ap); s = f"• {lab}: departures +{r['med']} min typical"
