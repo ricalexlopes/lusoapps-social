@@ -1,6 +1,6 @@
 # Exemplos do robô de redes sociais
 
-Gerado a 29/12/2026 01:15 (hora de Lisboa) com dados reais. **Nada foi publicado.**
+Gerado a 29/12/2026 09:24 (hora de Lisboa) com dados reais. **Nada foi publicado.**
 
 ## SwimHeat — provas da semana
 - **Quando:** segunda-feira 19:00
@@ -53,17 +53,15 @@ Todos los resultados en la app · All results in the app.
 ```
 ⚠️ Severe weather warnings in Europe · 29 Dec
 
-• Germany: 🟠 22 orange — wind
-• Israel: 🟠 3 orange — rain/flood
+• Germany: 🟠 17 orange — wind
+• Israel: 🟠 6 orange — coastal, rain/flood
 • Poland: 🟠 3 orange — wind
-• United Kingdom: 🟠 1 orange — flooding
 (number of regions with a warning)
 
 🇵🇹 Avisos laranja e vermelhos na Europa hoje:
-• Alemanha: 🟠 22 — vento
-• Israel: 🟠 3 — chuva/cheias
+• Alemanha: 🟠 17 — vento
+• Israel: 🟠 6 — agitação marítima, chuva/cheias
 • Polónia: 🟠 3 — vento
-• Reino Unido: 🟠 1 — cheias
 
 Official warnings on a live map, alerts for your area and your trip: stormhome.app (link in bio)
 Avisos oficiais no mapa e alertas para a tua zona e para a tua viagem.
