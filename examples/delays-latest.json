@@ -1,0 +1,105 @@
+{
+ "brand": "flighthome",
+ "image": "out/delays/2026-12-29_0112.png",
+ "text": "Airport delays right now ✈️⏱️\n• San Francisco (SFO): departures +63 min typical\n• Boston (BOS): departures +41 min typical — weather at the airport: mist, rain, strong wind (42 kt)\n• Cancún (CUN): departures +36 min typical\n• Dulles (IAD): departures +34 min typical — weather at the airport: rain\n• Manila (Pasay) (MNL): departures +30 min typical\nMost on time: Los Angeles (LAX), New Delhi (DEL), Singapore (SIN), Abu Dhabi (AUH), Perth (PER).\nWeather is part of the story at some of these airports. Check any airport's board and delays live in FlightHome — flighthome.app\n\nAtrasos nos aeroportos neste momento ✈️⏱️\n• San Francisco (SFO): partidas com +63 min de atraso típico\n• Boston (BOS): partidas com +41 min de atraso típico — tempo no aeroporto: neblina, chuva, vento forte (42 nós)\n• Cancún (CUN): partidas com +36 min de atraso típico\n• Dulles (IAD): partidas com +34 min de atraso típico — tempo no aeroporto: chuva\n• Manila (Pasay) (MNL): partidas com +30 min de atraso típico\nMais pontuais: Los Angeles (LAX), New Delhi (DEL), Singapore (SIN), Abu Dhabi (AUH), Perth (PER).\nO tempo faz parte da história em alguns destes aeroportos. Vê os quadros e atrasos de qualquer aeroporto ao vivo na FlightHome — flighthome.app\n\nDelay data: AeroDataBox · Weather: METAR",
+ "data": {
+  "utc": "2026-12-29T01:12+00:00",
+  "min_flights": 40,
+  "worst": [
+   {
+    "icao": "KSFO",
+    "n": 71,
+    "med": 63,
+    "cx": 0,
+    "amed": 47,
+    "idx": 3.5,
+    "wx": null
+   },
+   {
+    "icao": "KBOS",
+    "n": 87,
+    "med": 41,
+    "cx": 0,
+    "amed": 14,
+    "idx": 2.3,
+    "wx": [
+     "mist, rain, strong wind (42 kt)",
+     "neblina, chuva, vento forte (42 nós)"
+    ]
+   },
+   {
+    "icao": "MMUN",
+    "n": 59,
+    "med": 36,
+    "cx": 0,
+    "amed": 65,
+    "idx": 2,
+    "wx": null
+   },
+   {
+    "icao": "KIAD",
+    "n": 99,
+    "med": 34,
+    "cx": 0,
+    "amed": 26,
+    "idx": 1.9,
+    "wx": [
+     "rain",
+     "chuva"
+    ]
+   },
+   {
+    "icao": "RPLL",
+    "n": 57,
+    "med": 30,
+    "cx": 0,
+    "amed": -10,
+    "idx": 1.7,
+    "wx": null
+   }
+  ],
+  "best": [
+   {
+    "icao": "KLAX",
+    "n": 98,
+    "med": 0,
+    "cx": 0,
+    "amed": 5,
+    "idx": 0
+   },
+   {
+    "icao": "VIDP",
+    "n": 72,
+    "med": 0,
+    "cx": 0,
+    "amed": 0,
+    "idx": 0
+   },
+   {
+    "icao": "WSSS",
+    "n": 61,
+    "med": 0,
+    "cx": 0,
+    "amed": -16,
+    "idx": 0
+   },
+   {
+    "icao": "OMAA",
+    "n": 57,
+    "med": 0,
+    "cx": 0,
+    "amed": 11,
+    "idx": 0
+   },
+   {
+    "icao": "YPPH",
+    "n": 47,
+    "med": 0,
+    "cx": 0,
+    "amed": 0,
+    "idx": 0
+   }
+  ],
+  "busy_airports": 50
+ }
+}
