@@ -87,11 +87,12 @@ NAMES = {"KIAD": "Washington Dulles", "KDCA": "Washington National", "KBWI": "Ba
          "KMDW": "Chicago Midway", "RJTT": "Tokyo Haneda", "RJAA": "Tokyo Narita", "KDFW": "Dallas/Fort Worth",
          "KIAH": "Houston", "KFLL": "Fort Lauderdale", "LIRF": "Rome", "LIMC": "Milan Malpensa", "EDDF": "Frankfurt",
          "EDDM": "Munich", "LEMD": "Madrid", "LEBL": "Barcelona", "LPPT": "Lisbon", "OMDB": "Dubai", "VHHH": "Hong Kong",
-         "WSSS": "Singapore", "RPLL": "Manila", "SBGR": "São Paulo", "CYYZ": "Toronto"}
+         "WSSS": "Singapore", "RPLL": "Manila", "SBGR": "São Paulo", "CYYZ": "Toronto", "RCTP": "Taipei", "RKSI": "Seoul Incheon", "VTBS": "Bangkok",
+         "EGGW": "London Luton", "EGLC": "London City", "KSFO": "San Francisco", "KLAX": "Los Angeles"}
 
 def label(icao, ap):
     name, city, cc, iata = ap.get(icao, (icao, "", "", ""))
-    short = NAMES.get(icao) or (city.split(" (")[0] if city else name)
+    short = NAMES.get(icao) or (city.split(" (")[0].split(",")[0].strip() if city else name)
     return f"{short} ({iata or icao})", name
 
 def main():
