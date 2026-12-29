@@ -39,8 +39,8 @@ def airports():
 
 POS = {}  # ICAO -> (lat, lon)
 # zoom boxes (lon0, lon1, lat0, lat1) for the second map: the region of the most delayed airport
-BOXES = {"Europe": (-13, 33, 34, 62), "North America": (-127, -65, 23, 51), "East Asia": (98, 146, 0, 45),
-         "Middle East & India": (32, 90, 8, 40), "South America": (-82, -34, -40, 8), "Oceania": (110, 180, -48, -8)}
+BOXES = {"Europe": (-17, 52, 36, 60), "North America": (-127, -62, 24, 51), "East Asia": (86, 153, 10, 42),
+         "Middle East & India": (30, 92, 8, 38), "South America": (-95, 0, -42, 8), "Oceania": (105, 180, -45, -10)}
 
 def level(med):
     return "#C0392B" if med >= 30 else ("#F39C12" if med >= 15 else "#1E9E5A")  # same levels as the app (red = 30 min+)
@@ -202,13 +202,13 @@ def main():
         return f"+{r['med']} min" if r["med"] > 0 else "on time"
     # biggest delays: one row each (taller when there is a weather line)
     y = 0.815
-    ax.text(0.06, y, "Biggest delays", color="#C0392B", fontsize=22, fontweight="bold", va="center"); y -= 0.035
+    ax.text(0.06, y, "Biggest delays", color=FH["navy"], fontsize=22, fontweight="bold", va="center"); y -= 0.035
     for r in worst:
         h = 0.072 if r.get("wx") else 0.056
         ax.add_patch(FancyBboxPatch((0.06, y - h), 0.88, h, boxstyle="round,pad=0,rounding_size=0.012", fc="white", ec=FH["line"]))
         ty = y - (0.024 if r.get("wx") else h / 2)
         ax.text(0.09, ty, label(r["icao"], ap)[0], color=FH["navy"], fontsize=19, fontweight="bold", va="center")
-        ax.text(0.91, ty, val(r), color="#C0392B", fontsize=19, fontweight="bold", ha="right", va="center")
+        ax.text(0.91, ty, val(r), color=level(r["med"]), fontsize=19, fontweight="bold", ha="right", va="center")
         if r.get("wx"):
             ax.text(0.09, y - 0.054, "Weather now: " + r["wx"][0], color=FH["muted"], fontsize=13.5, va="center")
         y -= h + 0.01
