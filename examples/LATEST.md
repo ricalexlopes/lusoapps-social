@@ -1,19 +1,19 @@
 # Exemplos do robô de redes sociais
 
-Gerado a 26/12/2026 19:26 (hora de Lisboa) com dados reais. **Nada foi publicado.**
+Gerado a 29/12/2026 00:23 (hora de Lisboa) com dados reais. **Nada foi publicado.**
 
 ## SwimHeat — provas da semana
 - **Quando:** segunda-feira 19:00
 - **Onde:** Facebook + Instagram
-- **Imagem:** https://lusoapps.com/social/fotos/livres-de-cima.jpg ✅
+- **Imagem:** https://lusoapps.com/social/fotos/mariposa-escuro.jpg ✅
 
-![imagem](https://lusoapps.com/social/fotos/livres-de-cima.jpg)
+![imagem](https://lusoapps.com/social/fotos/mariposa-escuro.jpg)
 
 ```
-🏊 Esta semana no SwimHeat · seg 21–dom 27 dez
+🏊 Esta semana no SwimHeat · seg 28–dom 3 jan
 
 🇪🇸 España
-• sáb 26 dic · Zaragoza (O) — Trofeo San Silvestre 2627 (25m)
+• lun 28 dic · Barcelona — Arena Swim Meeting -CNSA (50m)
 
 Segue o teu nadador ao vivo: provas, tempos, lugares e mínimos no telemóvel. Grátis.
 Sigue a tu nadador en directo · Follow your swimmer live.
@@ -25,19 +25,16 @@ Sigue a tu nadador en directo · Follow your swimmer live.
 ## SwimHeat — resumo de domingo
 - **Quando:** domingo 21:00
 - **Onde:** Facebook + Instagram
-- **Imagem:** https://lusoapps.com/social/fotos/subaquatica-nadador.jpg ✅
+- **Imagem:** https://lusoapps.com/social/fotos/mariposa-prova.jpg ✅
 - **Nota:** Só números, nunca nomes. 'Melhor tempo da época' compara com os tempos desta época que o SwimHeat tem (só Portugal).
 
-![imagem](https://lusoapps.com/social/fotos/subaquatica-nadador.jpg)
+![imagem](https://lusoapps.com/social/fotos/mariposa-prova.jpg)
 
 ```
-📊 O fim de semana em números · sáb 19–dom 20 dez
+📊 O fim de semana em números · sáb 26–dom 27 dez
 
-🇵🇹 6 provas (Albufeira, Braga, Coruche, Lagoa, Leiria, OUREM)
-   1256 nadadores · 91 clubes · 3528 tempos individuais
-   ⚡ 694 vezes um nadador bateu o seu melhor tempo da época
-🇪🇸 9 competiciones (Cartagena, Getxo, Gijón, Girona, Logroño, Navàs, Santa Perpètua de Mogoda)
-   1514 nadadores · 96 clubes · 3484 tiempos individuales
+🇪🇸 1 competiciones (Zaragoza (O))
+   182 nadadores · 7 clubes · 182 tiempos individuales
 
 Todos os resultados, parciais e recordes pessoais na app. Grátis.
 Todos los resultados en la app · All results in the app.
@@ -49,32 +46,24 @@ Todos los resultados en la app · All results in the app.
 ## StormHome — avisos
 - **Quando:** todos os dias às 08:00 (só se houver laranja/vermelho ou ciclone)
 - **Onde:** Facebook + Instagram
-- **Imagem:** out/2026-12-26/stormhome.png
+- **Imagem:** out/2026-12-29/stormhome.png
 
-![imagem](../out/2026-12-26/stormhome.png)
+![imagem](../out/2026-12-29/stormhome.png)
 
 ```
-⚠️ Severe weather warnings in Europe · 26 Dec
+⚠️ Severe weather warnings in Europe · 29 Dec
 
-• Germany: 🟠 33 orange — wind
-• Greece: 🟠 5 orange — rain, thunderstorms
-• United Kingdom: 🟠 5 orange — flooding
-• Spain: 🟠 3 orange — coastal, wind
-• Montenegro: 🟠 2 orange — wind
-• Croatia: 🟠 1 orange — wind
-• Finland: 🟠 1 orange — coastal
-• Italy: 🟠 1 orange — wind
+• Germany: 🟠 22 orange — wind
+• Israel: 🟠 3 orange — rain/flood
+• Poland: 🟠 3 orange — wind
+• United Kingdom: 🟠 1 orange — flooding
 (number of regions with a warning)
 
 🇵🇹 Avisos laranja e vermelhos na Europa hoje:
-• Alemanha: 🟠 33 — vento
-• Grécia: 🟠 5 — chuva, trovoada
-• Reino Unido: 🟠 5 — cheias
-• Espanha: 🟠 3 — agitação marítima, vento
-• Montenegro: 🟠 2 — vento
-• Croácia: 🟠 1 — vento
-• Finlândia: 🟠 1 — agitação marítima
-• Itália: 🟠 1 — vento
+• Alemanha: 🟠 22 — vento
+• Israel: 🟠 3 — chuva/cheias
+• Polónia: 🟠 3 — vento
+• Reino Unido: 🟠 1 — cheias
 
 Official warnings on a live map, alerts for your area and your trip: stormhome.app (link in bio)
 Avisos oficiais no mapa e alertas para a tua zona e para a tua viagem.
@@ -84,56 +73,30 @@ Sources: MeteoAlarm (EUMETNET, CC BY 4.0), GDACS. Always follow your local autho
 #StormHome #weather #severeweather #meteo
 ```
 
-## FlightHome — aterragens de emergência (7700) de 2026-12-25
+## FlightHome — aterragens de emergência (7700) de 2026-12-28
 - **Quando:** todos os dias às 09:00 (só se houver casos)
 - **Onde:** Facebook + Instagram
-- **Imagem:** out/2026-12-25/flighthome.png
-- **Nota:** 3 aviões no registo do dia; 1 com 7700, vistos 2+ vezes e terminados a menos de 15 km de um aeroporto (1 com sinal perdido na aproximação = aterragem não confirmada). Casos militares só entram depois do fim. Percurso no mapa: completo. Fonte: Dados: FlyItalyADSB (CC BY-SA 4.0).
+- **Imagem:** out/2026-12-28/flighthome.png
+- **Nota:** 9 aviões no registo do dia; 1 com 7700, vistos 2+ vezes e terminados a menos de 15 km de um aeroporto (0 com sinal perdido na aproximação = aterragem não confirmada). Casos militares só entram depois do fim. Percurso no mapa: completo. Fonte: Data by Airplanes.Live (airplanes.live).
 
-![imagem](../out/2026-12-25/flighthome.png)
+![imagem](../out/2026-12-28/flighthome.png)
 
 ```
-✈️ Squawk 7700 · 25 Dec 2026
+✈️ Emergency landings · 28 Dec 2026
 
-• AEA1083 (Boeing 737-800) squawked 7700 and was followed to the final approach to Venezia / Tessera -  Marco Polo Airport at 16:54 UTC — landing not confirmed
+• UCA4262 (Embraer ERJ-145XR) squawked 7700 and landed at 15:21 UTC in Washington (IAD)
 
 Squawk 7700 asks air traffic control for priority — for medical, technical or precautionary reasons. We don't know the cause of each case.
 
-🇵🇹 Código 7700 · 25 dez
-• AEA1083 (B738) declarou 7700 e foi seguido até à aproximação final a Venezia / Tessera -  Marco Polo Airport às 16:54 UTC — aterragem não confirmada
+🇵🇹 Aterragens de emergência · 28 dez
+• UCA4262 (E45X) declarou 7700 e aterrou às 15:21 UTC em Washington (IAD)
 O código 7700 pede prioridade ao controlo aéreo — por razões médicas, técnicas ou por precaução. Não sabemos a causa de cada caso.
 
 Follow flights live · Segue os voos ao vivo: flighthome.app (link in bio)
-Dados: FlyItalyADSB (CC BY-SA 4.0).
+Data by Airplanes.Live (airplanes.live).
 
 #FlightHome #aviation #avgeek #squawk7700
 ```
 
-## FlightHome — aterragens de emergência (7700) de hoje, 2026-12-26 (até agora)
-- **Quando:** todos os dias às 09:00 (só se houver casos)
-- **Onde:** Facebook + Instagram
-- **Imagem:** out/2026-12-26/flighthome.png
-- **Nota:** 8 aviões no registo do dia; 3 com 7700, vistos 2+ vezes e terminados a menos de 15 km de um aeroporto (1 com sinal perdido na aproximação = aterragem não confirmada). Casos militares só entram depois do fim. Percurso no mapa: completo. Fonte: Dados: FlyItalyADSB (CC BY-SA 4.0).
-
-![imagem](../out/2026-12-26/flighthome.png)
-
-```
-✈️ Emergency landings · 26 Dec 2026
-
-• BAW971 (Airbus A-320) squawked 7700 and landed at 07:07 UTC in London (LHR)
-• SKW5764 (Bombardier Regional Jet CRJ-200) squawked 7700 and landed at 14:35 UTC in Chicago (ORD)
-• SKW5065 (Bombardier Regional Jet CRJ-200) squawked 7700 and was followed to the final approach to Cincinnati Northern Kentucky International Airport at 16:32 UTC — landing not confirmed
-
-Squawk 7700 asks air traffic control for priority — for medical, technical or precautionary reasons. We don't know the cause of each case.
-
-🇵🇹 Aterragens de emergência · 26 dez
-• BAW971 (A320) declarou 7700 e aterrou às 07:07 UTC em London (LHR)
-• SKW5764 (CRJ2) declarou 7700 e aterrou às 14:35 UTC em Chicago (ORD)
-• SKW5065 (CRJ2) declarou 7700 e foi seguido até à aproximação final a Cincinnati Northern Kentucky International Airport às 16:32 UTC — aterragem não confirmada
-O código 7700 pede prioridade ao controlo aéreo — por razões médicas, técnicas ou por precaução. Não sabemos a causa de cada caso.
-
-Follow flights live · Segue os voos ao vivo: flighthome.app (link in bio)
-Dados: FlyItalyADSB (CC BY-SA 4.0).
-
-#FlightHome #aviation #avgeek #squawk7700
-```
+## FlightHome — aterragens de emergência (7700) de hoje, 2026-12-29 (até agora)
+_Hoje não publicaria nada (sem conteúdo para este tipo de publicação)._
