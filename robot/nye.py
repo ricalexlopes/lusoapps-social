@@ -69,6 +69,13 @@ def main():
             print(f"{r}: {s['n_air']} airborne / {s['n_all']} total")
             save(r, "test-" + datetime.now(timezone.utc).strftime("%d%H%M"), [s])
         return
+    if mode == "probe":  # probe name:lat,lon;lat,lon name2:...  -> coverage of other places
+        for spec in sys.argv[2:]:
+            name, pts = spec.split(":")
+            REGIONS[name] = {"c": [tuple(map(float, p.split(","))) for p in pts.split(";")]}
+            s = snapshot(name)
+            print(f"{name}: {s['n_air']} airborne / {s['n_all']} total")
+        return
     region = sys.argv[2]
     R = REGIONS[region]
     now = datetime.now(timezone.utc)

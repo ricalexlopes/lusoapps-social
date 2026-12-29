@@ -7,6 +7,7 @@ on:
     inputs:
       mode: { description: "test or window", default: "test" }
       region: { description: "beijing | london | newyork | la (window only)", default: "" }
+      probe: { description: "probe specs name:lat,lon;lat,lon ...", default: "" }
   schedule:
     - cron: "47 14 * * *"   # Beijing midnight 16:00 UTC
     - cron: "47 22 * * *"   # London midnight 00:00 UTC
@@ -27,13 +28,14 @@ jobs:
           SCHED: ${{ github.event.schedule }}
           MODE: ${{ github.event.inputs.mode }}
           REGION: ${{ github.event.inputs.region }}
+          PROBE: ${{ github.event.inputs.probe }}
         run: |
           case "$SCHED" in
             "47 14 * * *") python robot/nye.py window beijing ;;
             "47 22 * * *") python robot/nye.py window london ;;
             "47 3 * * *")  python robot/nye.py window newyork ;;
             "47 6 * * *")  python robot/nye.py window la ;;
-            *) if [ "$MODE" = "window" ]; then python robot/nye.py window "$REGION"; else python robot/nye.py test; fi ;;
+            *) if [ "$MODE" = "probe" ]; then python robot/nye.py probe $PROBE; elif [ "$MODE" = "window" ]; then python robot/nye.py window "$REGION"; else python robot/nye.py test; fi ;;
           esac
       - name: save
         if: always()
