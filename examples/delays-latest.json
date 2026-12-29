@@ -1,9 +1,9 @@
 {
  "brand": "flighthome",
- "image": "out/delays/2026-12-29_0112.png",
- "text": "Airport delays right now ✈️⏱️\n• San Francisco (SFO): departures +63 min typical\n• Boston (BOS): departures +41 min typical — weather at the airport: mist, rain, strong wind (42 kt)\n• Cancún (CUN): departures +36 min typical\n• Dulles (IAD): departures +34 min typical — weather at the airport: rain\n• Manila (Pasay) (MNL): departures +30 min typical\nMost on time: Los Angeles (LAX), New Delhi (DEL), Singapore (SIN), Abu Dhabi (AUH), Perth (PER).\nWeather is part of the story at some of these airports. Check any airport's board and delays live in FlightHome — flighthome.app\n\nAtrasos nos aeroportos neste momento ✈️⏱️\n• San Francisco (SFO): partidas com +63 min de atraso típico\n• Boston (BOS): partidas com +41 min de atraso típico — tempo no aeroporto: neblina, chuva, vento forte (42 nós)\n• Cancún (CUN): partidas com +36 min de atraso típico\n• Dulles (IAD): partidas com +34 min de atraso típico — tempo no aeroporto: chuva\n• Manila (Pasay) (MNL): partidas com +30 min de atraso típico\nMais pontuais: Los Angeles (LAX), New Delhi (DEL), Singapore (SIN), Abu Dhabi (AUH), Perth (PER).\nO tempo faz parte da história em alguns destes aeroportos. Vê os quadros e atrasos de qualquer aeroporto ao vivo na FlightHome — flighthome.app\n\nDelay data: AeroDataBox · Weather: METAR",
+ "image": "out/delays/2026-12-29_0116.png",
+ "text": "Airport delays right now ✈️⏱️\n• San Francisco (SFO): departures +63 min typical\n• Boston (BOS): departures +41 min typical — weather at the airport: mist, rain, strong wind (42 kt), low cloud (900 ft)\n• Cancún (CUN): departures +36 min typical\n• Washington Dulles (IAD): departures +34 min typical — weather at the airport: rain\n• Manila (MNL): departures +30 min typical\nMost on time: Los Angeles (LAX), New Delhi (DEL), Singapore (SIN), Abu Dhabi (AUH), Perth (PER), Tampa (TPA).\nWeather is part of the story at some of these airports. Check any airport's board and delays live in FlightHome — flighthome.app\n\nAtrasos nos aeroportos neste momento ✈️⏱️\n• San Francisco (SFO): partidas com +63 min de atraso típico\n• Boston (BOS): partidas com +41 min de atraso típico — tempo no aeroporto: neblina, chuva, vento forte (42 nós), nuvens baixas (900 pés)\n• Cancún (CUN): partidas com +36 min de atraso típico\n• Washington Dulles (IAD): partidas com +34 min de atraso típico — tempo no aeroporto: chuva\n• Manila (MNL): partidas com +30 min de atraso típico\nMais pontuais: Los Angeles (LAX), New Delhi (DEL), Singapore (SIN), Abu Dhabi (AUH), Perth (PER), Tampa (TPA).\nO tempo faz parte da história em alguns destes aeroportos. Vê os quadros e atrasos de qualquer aeroporto ao vivo na FlightHome — flighthome.app\n\nDelay data: AeroDataBox · Weather: METAR",
  "data": {
-  "utc": "2026-12-29T01:12+00:00",
+  "utc": "2026-12-29T01:16+00:00",
   "min_flights": 40,
   "worst": [
    {
@@ -23,8 +23,8 @@
     "amed": 14,
     "idx": 2.3,
     "wx": [
-     "mist, rain, strong wind (42 kt)",
-     "neblina, chuva, vento forte (42 nós)"
+     "mist, rain, strong wind (42 kt), low cloud (900 ft)",
+     "neblina, chuva, vento forte (42 nós), nuvens baixas (900 pés)"
     ]
    },
    {
@@ -97,6 +97,14 @@
     "med": 0,
     "cx": 0,
     "amed": 0,
+    "idx": 0
+   },
+   {
+    "icao": "KTPA",
+    "n": 46,
+    "med": 0,
+    "cx": 0,
+    "amed": 12,
     "idx": 0
    }
   ],
