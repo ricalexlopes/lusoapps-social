@@ -1,13 +1,13 @@
 {
  "brand": "flighthome",
- "image": "out/delays/2026-12-29_0942_map.png",
+ "image": "out/delays/2026-12-29_0945_map.png",
  "images": [
-  "out/delays/2026-12-29_0942_map.png",
-  "out/delays/2026-12-29_0942.png"
+  "out/delays/2026-12-29_0945_map.png",
+  "out/delays/2026-12-29_0945.png"
  ],
  "text": "Airport delays right now ✈️⏱️\n• Bangkok (BKK): departures +29 min typical\n• Taipei (TPE): departures +26 min typical — weather at the airport: mist, rain, low cloud (600 ft)\n• San Francisco (SFO): departures +24 min typical, 1 cancelled\n• Manila (MNL): departures +22 min typical\n• Seoul Incheon (ICN): departures +21 min typical\nMost on time: Guangzhou (CAN), Frankfurt (FRA), Copenhagen (CPH), Rome (FCO), Singapore (SIN), London Luton (LTN).\nWeather is part of the story at some of these airports. Check any airport's board and delays live in FlightHome — flighthome.app\n\nAtrasos nos aeroportos neste momento ✈️⏱️\n• Bangkok (BKK): partidas com +29 min de atraso típico\n• Taipei (TPE): partidas com +26 min de atraso típico — tempo no aeroporto: neblina, chuva, nuvens baixas (600 pés)\n• San Francisco (SFO): partidas com +24 min de atraso típico, 1 cancelados\n• Manila (MNL): partidas com +22 min de atraso típico\n• Seoul Incheon (ICN): partidas com +21 min de atraso típico\nMais pontuais: Guangzhou (CAN), Frankfurt (FRA), Copenhagen (CPH), Rome (FCO), Singapore (SIN), London Luton (LTN).\nO tempo faz parte da história em alguns destes aeroportos. Vê os quadros e atrasos de qualquer aeroporto ao vivo na FlightHome — flighthome.app\n\nDelay data: AeroDataBox · Weather: METAR",
  "data": {
-  "utc": "2026-12-29T09:42+00:00",
+  "utc": "2026-12-29T09:45+00:00",
   "min_flights": 40,
   "worst": [
    {

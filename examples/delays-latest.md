@@ -1,8 +1,8 @@
-# Delays draft 29 Dec 2026, 09:42 UTC
+# Delays draft 29 Dec 2026, 09:45 UTC
 
-![](../out/delays/2026-12-29_0942_map.png)
+![](../out/delays/2026-12-29_0945_map.png)
 
-![](../out/delays/2026-12-29_0942.png)
+![](../out/delays/2026-12-29_0945.png)
 
 ```
 Airport delays right now ✈️⏱️
