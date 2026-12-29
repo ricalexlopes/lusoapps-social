@@ -70,15 +70,28 @@ def weather(icao):
     if g: gust = int(g.group(1))
     if (gust or 0) >= 35 or wind >= 25:
         en.append(f"strong wind ({gust or wind} kt)"); pt.append(f"vento forte ({gust or wind} nós)")
+    cl = re.findall(r"(BKN|OVC|VV)(\d{3})", raw)
+    if cl:
+        base = min(int(h) * 100 for _, h in cl)
+        if base < 1000:
+            en.append(f"low cloud ({base} ft)"); pt.append(f"nuvens baixas ({base} pés)")
     if vis is not None and vis < 1500:
         en.append(f"visibility {vis} m"); pt.append(f"visibilidade {vis} m")
     if not en:
         return None
     return ", ".join(en), ", ".join(pt)
 
+NAMES = {"KIAD": "Washington Dulles", "KDCA": "Washington National", "KBWI": "Baltimore", "KJFK": "New York JFK",
+         "KLGA": "New York LaGuardia", "KEWR": "Newark", "EGLL": "London Heathrow", "EGKK": "London Gatwick",
+         "EGSS": "London Stansted", "LFPG": "Paris CDG", "LFPO": "Paris Orly", "KORD": "Chicago O'Hare",
+         "KMDW": "Chicago Midway", "RJTT": "Tokyo Haneda", "RJAA": "Tokyo Narita", "KDFW": "Dallas/Fort Worth",
+         "KIAH": "Houston", "KFLL": "Fort Lauderdale", "LIRF": "Rome", "LIMC": "Milan Malpensa", "EDDF": "Frankfurt",
+         "EDDM": "Munich", "LEMD": "Madrid", "LEBL": "Barcelona", "LPPT": "Lisbon", "OMDB": "Dubai", "VHHH": "Hong Kong",
+         "WSSS": "Singapore", "RPLL": "Manila", "SBGR": "São Paulo", "CYYZ": "Toronto"}
+
 def label(icao, ap):
     name, city, cc, iata = ap.get(icao, (icao, "", "", ""))
-    short = city or name
+    short = NAMES.get(icao) or (city.split(" (")[0] if city else name)
     return f"{short} ({iata or icao})", name
 
 def main():
@@ -95,7 +108,7 @@ def main():
     if len(rows) < 10:
         print("too few busy airports in the data:", len(rows)); return 1
     worst = sorted(rows, key=lambda r: -r["med"])[:5]
-    best = sorted([r for r in rows if r["cx"] == 0], key=lambda r: (r["med"], -r["n"]))[:5]
+    best = sorted([r for r in rows if r["cx"] == 0], key=lambda r: (max(r["med"], 0), -r["n"]))[:6]
     for r in worst:
         r["wx"] = weather(r["icao"]); time.sleep(1)
     stamp = datetime.now(timezone.utc)
@@ -109,24 +122,32 @@ def main():
     ax.text(0.06, 0.95, "FlightHome", color="white", fontsize=30, fontweight="bold", va="center")
     ax.text(0.06, 0.895, "Airport delays right now", color="#FFD8C2", fontsize=21, fontweight="bold", va="center")
     ax.text(0.94, 0.95, when, color="white", fontsize=14, ha="right", va="center")
-    def block(y, title, color, items, delayed):
-        ax.text(0.06, y, title, color=color, fontsize=22, fontweight="bold", va="center"); y -= 0.055
-        for r in items:
-            lab, _ = label(r["icao"], ap)
-            ax.add_patch(FancyBboxPatch((0.06, y - 0.03), 0.88, 0.058 if not (delayed and r.get("wx")) else 0.072,
-                                        boxstyle="round,pad=0.004,rounding_size=0.012", color="white", ec=FH["line"]))
-            ax.text(0.09, y + (0.006 if delayed and r.get("wx") else 0), lab, color=FH["navy"], fontsize=19, fontweight="bold", va="center")
-            v = f"+{r['med']} min" if r["med"] > 0 else ("on time" if r["med"] >= -1 else f"{r['med']} min")
-            ax.text(0.91, y + (0.006 if delayed and r.get("wx") else 0), v, color=color, fontsize=19, fontweight="bold", ha="right", va="center")
-            if delayed and r.get("wx"):
-                ax.text(0.09, y - 0.022, "Weather now: " + r["wx"][0], color=FH["muted"], fontsize=13.5, va="center")
-            y -= 0.085 if delayed and r.get("wx") else 0.07
-        return y
-    y = block(0.81, "Biggest delays", "#C0392B", worst, True)
-    block(y - 0.02, "Most on time", FH["green"], best, False)
+    def val(r):
+        return f"+{r['med']} min" if r["med"] > 0 else "on time"
+    # biggest delays: one row each (taller when there is a weather line)
+    y = 0.815
+    ax.text(0.06, y, "Biggest delays", color="#C0392B", fontsize=22, fontweight="bold", va="center"); y -= 0.035
+    for r in worst:
+        h = 0.072 if r.get("wx") else 0.056
+        ax.add_patch(FancyBboxPatch((0.06, y - h), 0.88, h, boxstyle="round,pad=0,rounding_size=0.012", fc="white", ec=FH["line"]))
+        ty = y - (0.024 if r.get("wx") else h / 2)
+        ax.text(0.09, ty, label(r["icao"], ap)[0], color=FH["navy"], fontsize=19, fontweight="bold", va="center")
+        ax.text(0.91, ty, val(r), color="#C0392B", fontsize=19, fontweight="bold", ha="right", va="center")
+        if r.get("wx"):
+            ax.text(0.09, y - 0.054, "Weather now: " + r["wx"][0], color=FH["muted"], fontsize=13.5, va="center")
+        y -= h + 0.01
+    # most on time: two columns
+    y -= 0.03
+    ax.text(0.06, y, "Most on time", color=FH["green"], fontsize=22, fontweight="bold", va="center"); y -= 0.035
+    for i, r in enumerate(best[:6]):
+        x = 0.06 if i % 2 == 0 else 0.51
+        yy = y - (i // 2) * 0.064
+        ax.add_patch(FancyBboxPatch((x, yy - 0.054), 0.43, 0.054, boxstyle="round,pad=0,rounding_size=0.012", fc="white", ec=FH["line"]))
+        ax.text(x + 0.025, yy - 0.027, label(r["icao"], ap)[0], color=FH["navy"], fontsize=15.5, fontweight="bold", va="center")
+        ax.text(x + 0.41, yy - 0.027, val(r), color=FH["green"], fontsize=14, fontweight="bold", ha="right", va="center")
     ax.text(0.06, 0.07, "flighthome.app", color=FH["orange"], fontsize=22, fontweight="bold", va="center")
     ax.text(0.06, 0.035, f"Typical (median) departure delay, busy airports ({MIN_FLIGHTS}+ departures). "
-            "Delay data: AeroDataBox · Weather: METAR (aviationweather.gov)", color=FH["muted"], fontsize=10.5, va="center")
+            "Delay data: AeroDataBox · Weather: METAR (aviationweather.gov)", color=FH["muted"], fontsize=10, va="center")
     fig.savefig(os.path.join(ROOT, img), dpi=100, facecolor=fig.get_facecolor()); plt.close(fig)
     # ---- text (EN first, then PT)
     def line_en(r):
