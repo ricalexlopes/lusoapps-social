@@ -1,0 +1,44 @@
+# FlightHome — New Year's Eve snapshots (29/12/2026). Reads public data only; publishes nothing; gets no page keys.
+# Each run starts ~70 min before local midnight, waits, then saves one snapshot per minute from -15 to +15 min.
+# On days that are not 30/12-1/1 the script stops at once. Remove this file after 1/1/2027.
+name: nye-snapshots
+on:
+  workflow_dispatch:
+    inputs:
+      mode: { description: "test or window", default: "test" }
+      region: { description: "beijing | london | newyork | la (window only)", default: "" }
+  schedule:
+    - cron: "47 14 * * *"   # Beijing midnight 16:00 UTC
+    - cron: "47 22 * * *"   # London midnight 00:00 UTC
+    - cron: "47 3 * * *"    # New York midnight 05:00 UTC
+    - cron: "47 6 * * *"    # Los Angeles midnight 08:00 UTC
+permissions:
+  contents: write
+jobs:
+  snap:
+    runs-on: ubuntu-latest
+    timeout-minutes: 200
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - name: snapshots
+        env:
+          SCHED: ${{ github.event.schedule }}
+          MODE: ${{ github.event.inputs.mode }}
+          REGION: ${{ github.event.inputs.region }}
+        run: |
+          case "$SCHED" in
+            "47 14 * * *") python robot/nye.py window beijing ;;
+            "47 22 * * *") python robot/nye.py window london ;;
+            "47 3 * * *")  python robot/nye.py window newyork ;;
+            "47 6 * * *")  python robot/nye.py window la ;;
+            *) if [ "$MODE" = "window" ]; then python robot/nye.py window "$REGION"; else python robot/nye.py test; fi ;;
+          esac
+      - name: save
+        if: always()
+        run: |
+          git config user.name "lusoapps-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          [ -d nye ] && git add nye || exit 0
+          git diff --cached --quiet || (git commit -m "FlightHome NYE snapshots" && for i in 1 2 3; do git pull --rebase -q && git push && break; sleep 5; done)
