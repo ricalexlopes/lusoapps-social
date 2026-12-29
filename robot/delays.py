@@ -106,7 +106,7 @@ def main():
         rows.append({"icao": a["icao"], "n": dep["n"], "med": dep["med"], "cx": dep.get("cx") or 0,
                      "amed": arr.get("med"), "idx": dep.get("idx")})
     if len(rows) < 10:
-        print("too few busy airports in the data:", len(rows)); return 1
+        print("too few busy airports in the data:", len(rows)); return None
     worst = sorted(rows, key=lambda r: -r["med"])[:5]
     best = sorted([r for r in rows if r["cx"] == 0], key=lambda r: (max(r["med"], 0), -r["n"]))[:6]
     for r in worst:
@@ -178,7 +178,48 @@ def main():
     json.dump(draft, open(os.path.join(ROOT, "examples", "delays-latest.json"), "w"), ensure_ascii=False, indent=1)
     open(os.path.join(ROOT, "examples", "delays-latest.md"), "w").write(f"# Delays draft {when}\n\n![]({'../' + img})\n\n```\n{text}\n```\n")
     print(text)
+    return {"draft": draft, "rows": rows, "stamp": stamp}
+
+# ---- automatic posting (Ricardo 29/12: Mon/Wed/Fri + bad days, published automatically)
+STATE = os.path.join(ROOT, "examples", "delays-state.json")
+
+def bad_day(rows):
+    """A really bad moment: a busy airport with 1 h+ typical delay, or 3+ airports with 45 min+."""
+    big = [r for r in rows if r["n"] >= 60 and r["med"] >= 60]
+    many = [r for r in rows if r["med"] >= 45]
+    return bool(big) or len(many) >= 3
+
+def auto(kind):
+    st = json.load(open(STATE)) if os.path.exists(STATE) else {}
+    now = datetime.now(timezone.utc)
+    last = datetime.fromisoformat(st["last"]) if st.get("last") else None
+    hours = (now - last).total_seconds() / 3600 if last else 999
+    res = main()
+    if not isinstance(res, dict):
+        print("no draft"); return 0
+    if len(res["rows"]) < 50:
+        print("too few airports in the data — not posting"); return 0
+    if kind == "scheduled":
+        go = hours >= 12
+    else:
+        go = bad_day(res["rows"]) and hours >= 8 and st.get("extra_day") != now.strftime("%Y-%m-%d")
+        if go: st["extra_day"] = now.strftime("%Y-%m-%d")
+    print("post:", go, "| hours since last:", round(hours, 1))
+    if not go:
+        try: os.remove(os.path.join(ROOT, res["draft"]["image"]))  # no post -> keep the repository small
+        except OSError: pass
+        if kind == "check": json.dump(st, open(STATE, "w"), indent=1)
+        return 0
+    name = "approved/delays-" + res["stamp"].strftime("%Y%m%d-%H%M") + ".json"
+    d = dict(res["draft"]); d.pop("data", None)
+    json.dump(d, open(os.path.join(ROOT, name), "w"), ensure_ascii=False, indent=1)
+    st["last"] = now.isoformat(timespec="minutes")
+    json.dump(st, open(STATE, "w"), indent=1)
+    print("queued", name)
     return 0
 
 if __name__ == "__main__":
-    sys.exit(main())
+    if len(sys.argv) > 1 and sys.argv[1] in ("scheduled", "check"):
+        sys.exit(auto(sys.argv[1]))
+    r = main()
+    sys.exit(0 if isinstance(r, dict) else 1)

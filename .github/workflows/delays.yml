@@ -1,26 +1,48 @@
-# FlightHome — draft post "airport delays right now" (29/12/2026). Reads public data only; publishes nothing; gets no page keys.
-# The draft goes to examples/delays-latest.* and out/delays/; it is published only after Ricardo approves (approved/).
-name: delays-draft
+# FlightHome — "airport delays right now" posts (29/12/2026, Ricardo: Mon/Wed/Fri + bad days, published automatically).
+# Monday, Wednesday and Friday 17:23 UTC: one post. Every 3 hours: an extra post only on a really bad moment
+# (busy airport with 1 h+ typical delay, or 3+ airports with 45 min+), at most 1 extra a day and 8 h after the last post.
+# Manual run (workflow_dispatch) only makes a draft in examples/ (nothing published).
+name: delays-posts
 on:
   workflow_dispatch:
-    inputs:
-      min_flights: { description: "minimum departures for an airport to count", default: "40" }
+  schedule:
+    - cron: "23 17 * * 1,3,5"
+    - cron: "41 */3 * * *"
 permissions:
   contents: write
 concurrency: { group: repo-write, cancel-in-progress: false }
 jobs:
-  draft:
+  delays:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: { python-version: "3.12" }
       - run: pip install --quiet matplotlib
-      - run: python robot/delays.py
-        env: { MIN_FLIGHTS: "${{ github.event.inputs.min_flights || '40' }}" }
-      - run: |
+      - name: draft / decide
+        env: { SCHED: "${{ github.event.schedule }}" }
+        run: |
+          case "$SCHED" in
+            "23 17 * * 1,3,5") python robot/delays.py scheduled ;;
+            "41 */3 * * *")    python robot/delays.py check ;;
+            *)                 python robot/delays.py ;;
+          esac
+      - name: save (image first, so the post can use it)
+        run: |
           git config user.name "lusoapps-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add out/delays examples/delays-latest.* || true
-          git diff --cached --quiet || (git commit -m "FlightHome delays draft" && git pull --rebase -q && git push)
+          git add out/delays examples/delays-latest.* examples/delays-state.json approved 2>/dev/null || true
+          git diff --cached --quiet || (git commit -q -m "FlightHome delays" && git pull --rebase -q && git push -q)
+      - name: publish (only posts queued in approved/)
+        env:
+          FB_TOKEN_FLIGHTHOME: ${{ secrets.FB_TOKEN_FLIGHTHOME }}
+        run: |
+          ls approved/delays-*.json 2>/dev/null | grep -v result | grep -q . || exit 0
+          sleep 20
+          python robot/publish.py | tee -a "$GITHUB_STEP_SUMMARY"
+      - name: save results
+        if: always()
+        run: |
+          git add approved 2>/dev/null || true
+          git diff --cached --quiet || (git commit -q -m "Publish results" && git pull --rebase -q && git push -q)
