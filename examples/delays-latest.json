@@ -1,114 +1,114 @@
 {
  "brand": "flighthome",
- "image": "out/delays/2026-12-29_0956_map.png",
+ "image": "out/delays/2026-12-29_1732_map.png",
  "images": [
-  "out/delays/2026-12-29_0956_map.png",
-  "out/delays/2026-12-29_0956.png"
+  "out/delays/2026-12-29_1732_map.png",
+  "out/delays/2026-12-29_1732.png"
  ],
- "text": "Airport delays right now ✈️⏱️\n• San Francisco (SFO): departures +33 min typical, 1 cancelled\n• Bangkok (BKK): departures +28 min typical\n• Taipei (TPE): departures +24 min typical — weather at the airport: mist, rain, low cloud (600 ft)\n• Manila (MNL): departures +22 min typical\n• Seoul Incheon (ICN): departures +20 min typical\nMost on time: Frankfurt (FRA), Guangzhou (CAN), Madrid (MAD), Rome (FCO), Singapore (SIN), Zurich (ZRH).\nWeather is part of the story at some of these airports. Check any airport's board and delays live in FlightHome — flighthome.app\n\nAtrasos nos aeroportos neste momento ✈️⏱️\n• San Francisco (SFO): partidas com +33 min de atraso típico, 1 cancelados\n• Bangkok (BKK): partidas com +28 min de atraso típico\n• Taipei (TPE): partidas com +24 min de atraso típico — tempo no aeroporto: neblina, chuva, nuvens baixas (600 pés)\n• Manila (MNL): partidas com +22 min de atraso típico\n• Seoul Incheon (ICN): partidas com +20 min de atraso típico\nMais pontuais: Frankfurt (FRA), Guangzhou (CAN), Madrid (MAD), Rome (FCO), Singapore (SIN), Zurich (ZRH).\nO tempo faz parte da história em alguns destes aeroportos. Vê os quadros e atrasos de qualquer aeroporto ao vivo na FlightHome — flighthome.app\n\nDelay data: AeroDataBox · Weather: METAR",
+ "text": "Airport delays right now ✈️⏱️\n• London Heathrow (LHR): departures +39 min typical\n• Boston (BOS): departures +25 min typical\n• Mumbai (BOM): departures +24 min typical, 2 cancelled — weather at the airport: haze\n• Lisbon (LIS): departures +24 min typical\n• New York JFK (JFK): departures +23 min typical\nMost on time: Los Angeles (LAX), Zurich (ZRH), Rome (FCO), Dublin (DUB), Singapore (SIN), Orlando (SFB).\nWeather is part of the story at some of these airports. Check any airport's board and delays live in FlightHome — flighthome.app\n\nAtrasos nos aeroportos neste momento ✈️⏱️\n• London Heathrow (LHR): partidas com +39 min de atraso típico\n• Boston (BOS): partidas com +25 min de atraso típico\n• Mumbai (BOM): partidas com +24 min de atraso típico, 2 cancelados — tempo no aeroporto: bruma\n• Lisbon (LIS): partidas com +24 min de atraso típico\n• New York JFK (JFK): partidas com +23 min de atraso típico\nMais pontuais: Los Angeles (LAX), Zurich (ZRH), Rome (FCO), Dublin (DUB), Singapore (SIN), Orlando (SFB).\nO tempo faz parte da história em alguns destes aeroportos. Vê os quadros e atrasos de qualquer aeroporto ao vivo na FlightHome — flighthome.app\n\nDelay data: AeroDataBox · Weather: METAR",
  "data": {
-  "utc": "2026-12-29T09:56+00:00",
+  "utc": "2026-12-29T17:32+00:00",
   "min_flights": 40,
   "worst": [
    {
-    "icao": "KSFO",
-    "n": 61,
-    "med": 33,
-    "cx": 1,
-    "amed": 53,
-    "idx": 1.9,
-    "wx": null
-   },
-   {
-    "icao": "VTBS",
-    "n": 68,
-    "med": 28,
+    "icao": "EGLL",
+    "n": 109,
+    "med": 39,
     "cx": 0,
-    "amed": -2,
-    "idx": 1.6,
+    "amed": 0,
+    "idx": 2.2,
     "wx": null
    },
    {
-    "icao": "RCTP",
-    "n": 48,
+    "icao": "KBOS",
+    "n": 89,
+    "med": 25,
+    "cx": 0,
+    "amed": -5,
+    "idx": 1.4,
+    "wx": null
+   },
+   {
+    "icao": "VABB",
+    "n": 45,
     "med": 24,
-    "cx": 0,
-    "amed": 22,
-    "idx": 1.3,
+    "cx": 2,
+    "amed": 16,
+    "idx": 1.4,
     "wx": [
-     "mist, rain, low cloud (600 ft)",
-     "neblina, chuva, nuvens baixas (600 pés)"
+     "haze",
+     "bruma"
     ]
    },
    {
-    "icao": "RPLL",
-    "n": 54,
-    "med": 22,
+    "icao": "LPPT",
+    "n": 49,
+    "med": 24,
     "cx": 0,
-    "amed": -8,
-    "idx": 1.2,
+    "amed": 2,
+    "idx": 1.3,
     "wx": null
    },
    {
-    "icao": "RKSI",
-    "n": 64,
-    "med": 20,
+    "icao": "KJFK",
+    "n": 68,
+    "med": 23,
     "cx": 0,
-    "amed": -9,
-    "idx": 1.1,
+    "amed": 1,
+    "idx": 1.3,
     "wx": null
    }
   ],
   "best": [
    {
-    "icao": "EDDF",
-    "n": 80,
+    "icao": "KLAX",
+    "n": 98,
     "med": 0,
     "cx": 0,
-    "amed": -1,
+    "amed": -8,
     "idx": 0
    },
    {
-    "icao": "ZGGG",
-    "n": 78,
+    "icao": "LSZH",
+    "n": 48,
     "med": 0,
     "cx": 0,
-    "amed": -15,
-    "idx": 0
-   },
-   {
-    "icao": "LEMD",
-    "n": 75,
-    "med": 0,
-    "cx": 0,
-    "amed": -9,
+    "amed": 0,
     "idx": 0
    },
    {
     "icao": "LIRF",
-    "n": 69,
+    "n": 46,
+    "med": 0,
+    "cx": 0,
+    "amed": 0,
+    "idx": 0
+   },
+   {
+    "icao": "EIDW",
+    "n": 43,
+    "med": 0,
+    "cx": 0,
+    "amed": 0,
+    "idx": 0
+   },
+   {
+    "icao": "WSSS",
+    "n": 43,
     "med": 0,
     "cx": 0,
     "amed": -5,
     "idx": 0
    },
    {
-    "icao": "WSSS",
-    "n": 53,
+    "icao": "KSFB",
+    "n": 42,
     "med": 0,
     "cx": 0,
-    "amed": -3,
-    "idx": 0
-   },
-   {
-    "icao": "LSZH",
-    "n": 53,
-    "med": 0,
-    "cx": 0,
-    "amed": -4,
+    "amed": 0,
     "idx": 0
    }
   ],
-  "busy_airports": 36
+  "busy_airports": 50
  }
 }

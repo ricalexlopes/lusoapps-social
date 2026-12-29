@@ -1,26 +1,26 @@
-# Delays draft 29 Dec 2026, 09:56 UTC
+# Delays draft 29 Dec 2026, 17:32 UTC
 
-![](../out/delays/2026-12-29_0956_map.png)
+![](../out/delays/2026-12-29_1732_map.png)
 
-![](../out/delays/2026-12-29_0956.png)
+![](../out/delays/2026-12-29_1732.png)
 
 ```
 Airport delays right now ✈️⏱️
-• San Francisco (SFO): departures +33 min typical, 1 cancelled
-• Bangkok (BKK): departures +28 min typical
-• Taipei (TPE): departures +24 min typical — weather at the airport: mist, rain, low cloud (600 ft)
-• Manila (MNL): departures +22 min typical
-• Seoul Incheon (ICN): departures +20 min typical
-Most on time: Frankfurt (FRA), Guangzhou (CAN), Madrid (MAD), Rome (FCO), Singapore (SIN), Zurich (ZRH).
+• London Heathrow (LHR): departures +39 min typical
+• Boston (BOS): departures +25 min typical
+• Mumbai (BOM): departures +24 min typical, 2 cancelled — weather at the airport: haze
+• Lisbon (LIS): departures +24 min typical
+• New York JFK (JFK): departures +23 min typical
+Most on time: Los Angeles (LAX), Zurich (ZRH), Rome (FCO), Dublin (DUB), Singapore (SIN), Orlando (SFB).
 Weather is part of the story at some of these airports. Check any airport's board and delays live in FlightHome — flighthome.app
 
 Atrasos nos aeroportos neste momento ✈️⏱️
-• San Francisco (SFO): partidas com +33 min de atraso típico, 1 cancelados
-• Bangkok (BKK): partidas com +28 min de atraso típico
-• Taipei (TPE): partidas com +24 min de atraso típico — tempo no aeroporto: neblina, chuva, nuvens baixas (600 pés)
-• Manila (MNL): partidas com +22 min de atraso típico
-• Seoul Incheon (ICN): partidas com +20 min de atraso típico
-Mais pontuais: Frankfurt (FRA), Guangzhou (CAN), Madrid (MAD), Rome (FCO), Singapore (SIN), Zurich (ZRH).
+• London Heathrow (LHR): partidas com +39 min de atraso típico
+• Boston (BOS): partidas com +25 min de atraso típico
+• Mumbai (BOM): partidas com +24 min de atraso típico, 2 cancelados — tempo no aeroporto: bruma
+• Lisbon (LIS): partidas com +24 min de atraso típico
+• New York JFK (JFK): partidas com +23 min de atraso típico
+Mais pontuais: Los Angeles (LAX), Zurich (ZRH), Rome (FCO), Dublin (DUB), Singapore (SIN), Orlando (SFB).
 O tempo faz parte da história em alguns destes aeroportos. Vê os quadros e atrasos de qualquer aeroporto ao vivo na FlightHome — flighthome.app
 
 Delay data: AeroDataBox · Weather: METAR
