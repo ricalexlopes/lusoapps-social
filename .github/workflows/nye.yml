@@ -1,5 +1,5 @@
 # FlightHome — New Year's Eve snapshots (29/12/2026). Reads public data only; publishes nothing; gets no page keys.
-# Each run starts ~70 min before local midnight, waits, then saves one snapshot per minute from -15 to +15 min.
+# Each run starts ~2.5 h before (GitHub schedules can run late) local midnight, waits, then saves one snapshot per minute from -15 to +15 min.
 # On days that are not 30/12-1/1 the script stops at once. Remove this file after 1/1/2027.
 name: nye-snapshots
 on:
@@ -9,12 +9,12 @@ on:
       region: { description: "beijing | london | newyork | la (window only)", default: "" }
       probe: { description: "probe specs name:lat,lon;lat,lon ...", default: "" }
   schedule:
-    - cron: "47 11 * * *"   # Sydney midnight 13:00 UTC
-    - cron: "47 13 * * *"   # Tokyo midnight 15:00 UTC
-    - cron: "47 14 * * *"   # Beijing midnight 16:00 UTC
-    - cron: "47 22 * * *"   # London midnight 00:00 UTC
-    - cron: "47 3 * * *"    # New York midnight 05:00 UTC
-    - cron: "47 6 * * *"    # Los Angeles midnight 08:00 UTC
+    - cron: "31 10 * * *"   # Sydney midnight 13:00 UTC
+    - cron: "31 12 * * *"   # Tokyo midnight 15:00 UTC
+    - cron: "31 13 * * *"   # Beijing midnight 16:00 UTC
+    - cron: "31 21 * * *"   # London midnight 00:00 UTC
+    - cron: "31 2 * * *"    # New York midnight 05:00 UTC
+    - cron: "31 5 * * *"    # Los Angeles midnight 08:00 UTC
 permissions:
   contents: write
 jobs:
@@ -33,12 +33,12 @@ jobs:
           PROBE: ${{ github.event.inputs.probe }}
         run: |
           case "$SCHED" in
-            "47 11 * * *") python robot/nye.py window sydney ;;
-            "47 13 * * *") python robot/nye.py window tokyo ;;
-            "47 14 * * *") python robot/nye.py window beijing ;;
-            "47 22 * * *") python robot/nye.py window london ;;
-            "47 3 * * *")  python robot/nye.py window newyork ;;
-            "47 6 * * *")  python robot/nye.py window la ;;
+            "31 10 * * *") python robot/nye.py window sydney ;;
+            "31 12 * * *") python robot/nye.py window tokyo ;;
+            "31 13 * * *") python robot/nye.py window beijing ;;
+            "31 21 * * *") python robot/nye.py window london ;;
+            "31 2 * * *")  python robot/nye.py window newyork ;;
+            "31 5 * * *")  python robot/nye.py window la ;;
             *) if [ "$MODE" = "probe" ]; then python robot/nye.py probe $PROBE; elif [ "$MODE" = "window" ]; then python robot/nye.py window "$REGION"; else python robot/nye.py test; fi ;;
           esac
       - name: save
