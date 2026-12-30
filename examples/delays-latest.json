@@ -1,114 +1,111 @@
 {
  "brand": "flighthome",
- "image": "out/delays/2026-12-29_2356_map.png",
+ "image": "out/delays/2026-12-30_0716_map.png",
  "images": [
-  "out/delays/2026-12-29_2356_map.png",
-  "out/delays/2026-12-29_2356.png"
+  "out/delays/2026-12-30_0716_map.png",
+  "out/delays/2026-12-30_0716.png"
  ],
- "text": "Airport delays right now ✈️⏱️\n• Cancún (CUN): departures +53 min typical\n• San Francisco (SFO): departures +41 min typical, 8 cancelled — weather at the airport: rain\n• Manila (MNL): departures +27 min typical\n• Miami (MIA): departures +19 min typical\n• Seoul Incheon (ICN): departures +19 min typical\nMost on time: Los Angeles (LAX), Perth (PER), Abu Dhabi (AUH), Salt Lake City (SLC), Philadelphia (PHL), Doha (DOH).\nWeather is part of the story at some of these airports. Check any airport's board and delays live in FlightHome — flighthome.app\n\nAtrasos nos aeroportos neste momento ✈️⏱️\n• Cancún (CUN): partidas com +53 min de atraso típico\n• San Francisco (SFO): partidas com +41 min de atraso típico, 8 cancelados — tempo no aeroporto: chuva\n• Manila (MNL): partidas com +27 min de atraso típico\n• Miami (MIA): partidas com +19 min de atraso típico\n• Seoul Incheon (ICN): partidas com +19 min de atraso típico\nMais pontuais: Los Angeles (LAX), Perth (PER), Abu Dhabi (AUH), Salt Lake City (SLC), Philadelphia (PHL), Doha (DOH).\nO tempo faz parte da história em alguns destes aeroportos. Vê os quadros e atrasos de qualquer aeroporto ao vivo na FlightHome — flighthome.app\n\nDelay data: AeroDataBox · Weather: METAR",
+ "text": "Airport delays right now ✈️⏱️\n• San Francisco (SFO): departures +77 min typical, 18 cancelled\n• Dallas/Fort Worth (DFW): departures +56 min typical\n• Manila (MNL): departures +37 min typical\n• Bangkok (BKK): departures +27 min typical\n• Phoenix (PHX): departures +22 min typical\nMost on time: Los Angeles (LAX), Madrid (MAD), Istanbul (IST), Las Vegas (LAS), Hong Kong (HKG), Bengaluru (BLR).\nNo significant weather at the most delayed airports — knock-on delays travel through the network. Check any airport's board and delays live in FlightHome — flighthome.app\n\nAtrasos nos aeroportos neste momento ✈️⏱️\n• San Francisco (SFO): partidas com +77 min de atraso típico, 18 cancelados\n• Dallas/Fort Worth (DFW): partidas com +56 min de atraso típico\n• Manila (MNL): partidas com +37 min de atraso típico\n• Bangkok (BKK): partidas com +27 min de atraso típico\n• Phoenix (PHX): partidas com +22 min de atraso típico\nMais pontuais: Los Angeles (LAX), Madrid (MAD), Istanbul (IST), Las Vegas (LAS), Hong Kong (HKG), Bengaluru (BLR).\nSem mau tempo relevante nos aeroportos com mais atrasos — os atrasos propagam-se pela rede. Vê os quadros e atrasos de qualquer aeroporto ao vivo na FlightHome — flighthome.app\n\nDelay data: AeroDataBox · Weather: METAR",
  "data": {
-  "utc": "2026-12-29T23:56+00:00",
+  "utc": "2026-12-30T07:16+00:00",
   "min_flights": 40,
   "worst": [
    {
-    "icao": "MMUN",
-    "n": 76,
-    "med": 53,
-    "cx": 0,
-    "amed": 43,
-    "idx": 3,
+    "icao": "KSFO",
+    "n": 54,
+    "med": 77,
+    "cx": 18,
+    "amed": 116,
+    "idx": 5,
     "wx": null
    },
    {
-    "icao": "KSFO",
-    "n": 59,
-    "med": 41,
-    "cx": 8,
-    "amed": 82,
-    "idx": 3.6,
-    "wx": [
-     "rain",
-     "chuva"
-    ]
+    "icao": "KDFW",
+    "n": 40,
+    "med": 56,
+    "cx": 0,
+    "amed": 14,
+    "idx": 3.1,
+    "wx": null
    },
    {
     "icao": "RPLL",
-    "n": 57,
+    "n": 51,
+    "med": 37,
+    "cx": 0,
+    "amed": -4,
+    "idx": 2.1,
+    "wx": null
+   },
+   {
+    "icao": "VTBS",
+    "n": 69,
     "med": 27,
     "cx": 0,
-    "amed": -9,
+    "amed": 1,
     "idx": 1.5,
     "wx": null
    },
    {
-    "icao": "KMIA",
-    "n": 122,
-    "med": 19,
+    "icao": "KPHX",
+    "n": 59,
+    "med": 22,
     "cx": 0,
-    "amed": 17,
-    "idx": 1.1,
-    "wx": null
-   },
-   {
-    "icao": "RKSI",
-    "n": 64,
-    "med": 19,
-    "cx": 0,
-    "amed": -1,
-    "idx": 1.1,
+    "amed": 21,
+    "idx": 1.2,
     "wx": null
    }
   ],
   "best": [
    {
     "icao": "KLAX",
-    "n": 93,
+    "n": 83,
     "med": 0,
     "cx": 0,
-    "amed": 3,
+    "amed": 18,
     "idx": 0
    },
    {
-    "icao": "YPPH",
-    "n": 70,
+    "icao": "LEMD",
+    "n": 75,
     "med": 0,
     "cx": 0,
-    "amed": -61,
+    "amed": -1,
     "idx": 0
    },
    {
-    "icao": "OMAA",
-    "n": 53,
+    "icao": "LTFM",
+    "n": 64,
     "med": 0,
     "cx": 0,
-    "amed": 6,
+    "amed": -30,
     "idx": 0
    },
    {
-    "icao": "KSLC",
+    "icao": "KLAS",
     "n": 56,
-    "med": 1,
+    "med": 0,
     "cx": 0,
-    "amed": 0,
-    "idx": 0.1
+    "amed": 37,
+    "idx": 0
    },
    {
-    "icao": "KPHL",
-    "n": 53,
-    "med": 2,
+    "icao": "VHHH",
+    "n": 54,
+    "med": 0,
     "cx": 0,
-    "amed": 2,
-    "idx": 0.1
+    "amed": 1,
+    "idx": 0
    },
    {
-    "icao": "OTHH",
-    "n": 65,
-    "med": 3,
+    "icao": "VOBL",
+    "n": 54,
+    "med": 0,
     "cx": 0,
-    "amed": 21,
-    "idx": 0.2
+    "amed": -4,
+    "idx": 0
    }
   ],
-  "busy_airports": 45
+  "busy_airports": 38
  }
 }
