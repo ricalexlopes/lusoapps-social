@@ -1,5 +1,9 @@
-2026-12-30T11:51:04+00:00
-day 2026-12-30 7700 landed: []
+2026-12-30T19:28:54+00:00
+day 2026-12-30 7700 landed: ['O001051', 'MXY1677', 'CLX6', 'VWA317']
+trace ae093a from flighthome 457 points
+trace a208b1 from flighthome 904 points
+trace 4d012b from flighthome 440 points
+trace ac0f9b from flighthome 465 points
 day 2026-12-29 7700 landed: ['FFAB123', 'RUDY22']
-trace ae6ba5 no points 
-collect: 0 new tracks
+trace ae6ba5 from flighthome 287 points
+collect: 5 new tracks
