@@ -1,26 +1,26 @@
-# Delays draft 31 Dec 2026, 17:30 UTC
+# Delays draft 31 Dec 2026, 23:54 UTC
 
-![](../out/delays/2026-12-31_1730_map.png)
+![](../out/delays/2026-12-31_2354_map.png)
 
-![](../out/delays/2026-12-31_1730.png)
+![](../out/delays/2026-12-31_2354.png)
 
 ```
 Airport delays right now ✈️⏱️
-• London Heathrow (LHR): departures +35 min typical — weather at the airport: rain, drizzle
-• Bangkok (BKK): departures +22 min typical
-• Paris CDG (CDG): departures +20 min typical
-• Paris Orly (ORY): departures +20 min typical
-• New York JFK (JFK): departures +19 min typical
-Most on time: Los Angeles (LAX), San Francisco (SFO), Salt Lake City (SLC), Singapore (SIN), Tampa (TPA), Dublin (DUB).
+• Manila (MNL): departures +32 min typical
+• San Diego (SAN): departures +25 min typical
+• New York JFK (JFK): departures +20 min typical
+• Honolulu (HNL): departures +17 min typical — weather at the airport: strong wind (36 kt)
+• Fort Lauderdale (FLL): departures +17 min typical
+Most on time: Newark (EWR), Abu Dhabi (AUH), Perth (PER), Philadelphia (PHL), Los Angeles (LAX), Tampa (TPA).
 Weather is part of the story at some of these airports. Check any airport's board and delays live in FlightHome — flighthome.app
 
 Atrasos nos aeroportos neste momento ✈️⏱️
-• London Heathrow (LHR): partidas com +35 min de atraso típico — tempo no aeroporto: chuva, chuvisco
-• Bangkok (BKK): partidas com +22 min de atraso típico
-• Paris CDG (CDG): partidas com +20 min de atraso típico
-• Paris Orly (ORY): partidas com +20 min de atraso típico
-• New York JFK (JFK): partidas com +19 min de atraso típico
-Mais pontuais: Los Angeles (LAX), San Francisco (SFO), Salt Lake City (SLC), Singapore (SIN), Tampa (TPA), Dublin (DUB).
+• Manila (MNL): partidas com +32 min de atraso típico
+• San Diego (SAN): partidas com +25 min de atraso típico
+• New York JFK (JFK): partidas com +20 min de atraso típico
+• Honolulu (HNL): partidas com +17 min de atraso típico — tempo no aeroporto: vento forte (36 nós)
+• Fort Lauderdale (FLL): partidas com +17 min de atraso típico
+Mais pontuais: Newark (EWR), Abu Dhabi (AUH), Perth (PER), Philadelphia (PHL), Los Angeles (LAX), Tampa (TPA).
 O tempo faz parte da história em alguns destes aeroportos. Vê os quadros e atrasos de qualquer aeroporto ao vivo na FlightHome — flighthome.app
 
 Delay data: AeroDataBox · Weather: METAR
