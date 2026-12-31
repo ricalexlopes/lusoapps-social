@@ -1,26 +1,26 @@
-# Delays draft 31 Dec 2026, 07:20 UTC
+# Delays draft 31 Dec 2026, 17:30 UTC
 
-![](../out/delays/2026-12-31_0720_map.png)
+![](../out/delays/2026-12-31_1730_map.png)
 
-![](../out/delays/2026-12-31_0720.png)
+![](../out/delays/2026-12-31_1730.png)
 
 ```
 Airport delays right now ✈️⏱️
-• Chicago O'Hare (ORD): departures +50 min typical
-• Seoul Incheon (ICN): departures +32 min typical — weather at the airport: snow, rain, low cloud (500 ft)
-• Mumbai (BOM): departures +28 min typical
-• Bangkok (BKK): departures +26 min typical
-• San Diego (SAN): departures +23 min typical
-Most on time: Los Angeles (LAX), Madrid (MAD), Doha (DOH), Hong Kong (HKG), Singapore (SIN), Perth (PER).
+• London Heathrow (LHR): departures +35 min typical — weather at the airport: rain, drizzle
+• Bangkok (BKK): departures +22 min typical
+• Paris CDG (CDG): departures +20 min typical
+• Paris Orly (ORY): departures +20 min typical
+• New York JFK (JFK): departures +19 min typical
+Most on time: Los Angeles (LAX), San Francisco (SFO), Salt Lake City (SLC), Singapore (SIN), Tampa (TPA), Dublin (DUB).
 Weather is part of the story at some of these airports. Check any airport's board and delays live in FlightHome — flighthome.app
 
 Atrasos nos aeroportos neste momento ✈️⏱️
-• Chicago O'Hare (ORD): partidas com +50 min de atraso típico
-• Seoul Incheon (ICN): partidas com +32 min de atraso típico — tempo no aeroporto: neve, chuva, nuvens baixas (500 pés)
-• Mumbai (BOM): partidas com +28 min de atraso típico
-• Bangkok (BKK): partidas com +26 min de atraso típico
-• San Diego (SAN): partidas com +23 min de atraso típico
-Mais pontuais: Los Angeles (LAX), Madrid (MAD), Doha (DOH), Hong Kong (HKG), Singapore (SIN), Perth (PER).
+• London Heathrow (LHR): partidas com +35 min de atraso típico — tempo no aeroporto: chuva, chuvisco
+• Bangkok (BKK): partidas com +22 min de atraso típico
+• Paris CDG (CDG): partidas com +20 min de atraso típico
+• Paris Orly (ORY): partidas com +20 min de atraso típico
+• New York JFK (JFK): partidas com +19 min de atraso típico
+Mais pontuais: Los Angeles (LAX), San Francisco (SFO), Salt Lake City (SLC), Singapore (SIN), Tampa (TPA), Dublin (DUB).
 O tempo faz parte da história em alguns destes aeroportos. Vê os quadros e atrasos de qualquer aeroporto ao vivo na FlightHome — flighthome.app
 
 Delay data: AeroDataBox · Weather: METAR
