@@ -1,6 +1,6 @@
 # Exemplos do robô de redes sociais
 
-Gerado a 31/12/2026 15:15 (hora de Lisboa) com dados reais. **Nada foi publicado.**
+Gerado a 31/12/2026 15:27 (hora de Lisboa) com dados reais. **Nada foi publicado.**
 
 ## SwimHeat — provas da semana
 _Hoje não publicaria nada (sem conteúdo para este tipo de publicação)._
@@ -38,7 +38,7 @@ Todos los resultados en la app · All results in the app.
 
 • Switzerland: 🔴 39 red · 🟠 103 orange — snow/ice, wind
 • France: 🟠 63 orange — avalanches, rain/flood, snow/ice, wind
-• Germany: 🟠 61 orange — thunderstorms, wind
+• Germany: 🟠 63 orange — thunderstorms, wind
 • Czechia: 🟠 30 orange — wind
 • Austria: 🟠 13 orange — wind
 • Spain: 🟠 11 orange — coastal
@@ -52,7 +52,7 @@ Todos los resultados en la app · All results in the app.
 🇵🇹 Avisos laranja e vermelhos na Europa hoje:
 • Suíça: 🔴 39 · 🟠 103 — neve/gelo, vento
 • França: 🟠 63 — avalanches, chuva/cheias, neve/gelo, vento
-• Alemanha: 🟠 61 — trovoada, vento
+• Alemanha: 🟠 63 — trovoada, vento
 • Chéquia: 🟠 30 — vento
 • Áustria: 🟠 13 — vento
 • Espanha: 🟠 11 — agitação marítima
