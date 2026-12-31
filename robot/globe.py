@@ -68,8 +68,9 @@ def main(mode):
     if not (start - timedelta(hours=1, minutes=15) < utc() < end): print("not the right time"); return
     busy = [tuple(c) for c in json.load(open("nye/world-cells.json"))]
     near = lambda p, q: abs(p[0] - q[0]) < 6 and abs((p[1] - q[1] + 180) % 360 - 180) * math.cos(math.radians(p[0])) < 7
-    cells = [c for c in grid() if any(near(c, b) for b in busy)][:440]   # the busy areas and the ones beside them
-    cells = busy + [c for c in cells if c not in set(busy)]; cells = cells[:440]
+    score = lambda c: sum(near(c, b) for b in busy)
+    extra = sorted((c for c in grid() if c not in set(busy) and score(c)), key=lambda c: -score(c))  # beside the busy areas
+    cells = (busy + extra)[:440]
     print(len(cells), "areas", flush=True)
     snaps, t, k = [], start, 0
     while t < utc() - timedelta(minutes=1): t += timedelta(minutes=5)
