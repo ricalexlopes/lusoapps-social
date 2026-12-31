@@ -79,6 +79,8 @@ def main():
             print(f"{name}: {s['n_air']} airborne / {s['n_all']} total")
         return
     region = sys.argv[2]
+    if region.startswith("world"):  # whole-world globe (robot/globe.py)
+        import globe; globe.main(region); return
     R = REGIONS[region]
     now = datetime.now(timezone.utc)
     # the midnight we are waiting for: the next one at mid_utc_hour within 3 hours
