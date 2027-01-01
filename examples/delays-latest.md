@@ -1,27 +1,27 @@
-# Delays draft 1 Jan 2027, 13:48 UTC
+# Delays draft 1 Jan 2027, 15:00 UTC
 
-![](../out/delays/2027-01-01_1348_map.png)
+![](../out/delays/2027-01-01_1500_map.png)
 
-![](../out/delays/2027-01-01_1348.png)
+![](../out/delays/2027-01-01_1500.png)
 
 ```
 Airport delays right now ✈️⏱️
-• Tokyo Haneda (HND): departures +58 min typical, 2 cancelled
-• Manila (MNL): departures +41 min typical
-• Milan Malpensa (MXP): departures +34 min typical
-• Bangkok (BKK): departures +33 min typical
-• Seoul Incheon (ICN): departures +23 min typical
-Most on time: Frankfurt (FRA), Rome (FCO), Orlando (MCO), Dallas/Fort Worth (DFW), Copenhagen (CPH), Hong Kong (HKG).
-No significant weather at the most delayed airports — knock-on delays travel through the network. Check any airport's board and delays live in FlightHome — flighthome.app
+• Manila (MNL): departures +45 min typical
+• London Gatwick (LGW): departures +43 min typical, 1 cancelled — weather at the airport: rain
+• Bangkok (BKK): departures +34 min typical
+• Seoul Incheon (ICN): departures +32 min typical
+• Milan Malpensa (MXP): departures +31 min typical
+Most on time: Toronto (YYZ), Frankfurt (FRA), Denver (DEN), Rome (FCO), Dublin (DUB), Bengaluru (BLR).
+Weather is part of the story at some of these airports. Check any airport's board and delays live in FlightHome — flighthome.app
 
 Atrasos nos aeroportos neste momento ✈️⏱️
-• Tokyo Haneda (HND): partidas com +58 min de atraso típico, 2 cancelados
-• Manila (MNL): partidas com +41 min de atraso típico
-• Milan Malpensa (MXP): partidas com +34 min de atraso típico
-• Bangkok (BKK): partidas com +33 min de atraso típico
-• Seoul Incheon (ICN): partidas com +23 min de atraso típico
-Mais pontuais: Frankfurt (FRA), Rome (FCO), Orlando (MCO), Dallas/Fort Worth (DFW), Copenhagen (CPH), Hong Kong (HKG).
-Sem mau tempo relevante nos aeroportos com mais atrasos — os atrasos propagam-se pela rede. Vê os quadros e atrasos de qualquer aeroporto ao vivo na FlightHome — flighthome.app
+• Manila (MNL): partidas com +45 min de atraso típico
+• London Gatwick (LGW): partidas com +43 min de atraso típico, 1 cancelados — tempo no aeroporto: chuva
+• Bangkok (BKK): partidas com +34 min de atraso típico
+• Seoul Incheon (ICN): partidas com +32 min de atraso típico
+• Milan Malpensa (MXP): partidas com +31 min de atraso típico
+Mais pontuais: Toronto (YYZ), Frankfurt (FRA), Denver (DEN), Rome (FCO), Dublin (DUB), Bengaluru (BLR).
+O tempo faz parte da história em alguns destes aeroportos. Vê os quadros e atrasos de qualquer aeroporto ao vivo na FlightHome — flighthome.app
 
 Delay data: AeroDataBox · Weather: METAR
 ```
