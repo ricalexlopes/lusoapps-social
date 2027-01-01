@@ -1,6 +1,6 @@
 # Exemplos do robô de redes sociais
 
-Gerado a 01/01/2027 13:47 (hora de Lisboa) com dados reais. **Nada foi publicado.**
+Gerado a 01/01/2027 14:58 (hora de Lisboa) com dados reais. **Nada foi publicado.**
 
 ## SwimHeat — provas da semana
 _Hoje não publicaria nada (sem conteúdo para este tipo de publicação)._
@@ -36,7 +36,7 @@ Todos los resultados en la app · All results in the app.
 ```
 ⚠️ Severe weather warnings in Europe · 1 Jan
 
-• Germany: 🔴 82 red · 🟠 190 orange — snow/ice, wind
+• Germany: 🔴 82 red · 🟠 190 orange — snow/ice, thunderstorms, wind
 • Switzerland: 🔴 39 red · 🟠 103 orange — snow/ice, wind
 • France: 🔴 2 red · 🟠 65 orange — avalanches, flooding, rain/flood, snow/ice, wind
 • Poland: 🔴 1 red · 🟠 32 orange — wind
@@ -46,11 +46,11 @@ Todos los resultados en la app · All results in the app.
 • Italy: 🟠 13 orange — rain, snow/ice, wind
 • Bosnia: 🟠 9 orange — rain, wind
 • Croatia: 🟠 6 orange — rain, snow/ice, wind
-• + 5 more countries with orange warnings
+• + 4 more countries with orange warnings
 (number of regions with a warning)
 
 🇵🇹 Avisos laranja e vermelhos na Europa hoje:
-• Alemanha: 🔴 82 · 🟠 190 — neve/gelo, vento
+• Alemanha: 🔴 82 · 🟠 190 — neve/gelo, trovoada, vento
 • Suíça: 🔴 39 · 🟠 103 — neve/gelo, vento
 • França: 🔴 2 · 🟠 65 — avalanches, cheias, chuva/cheias, neve/gelo, vento
 • Polónia: 🔴 1 · 🟠 32 — vento
@@ -95,4 +95,26 @@ Data by Airplanes.Live (airplanes.live).
 ```
 
 ## FlightHome — aterragens de emergência (7700) de hoje, 2027-01-01 (até agora)
-_Hoje não publicaria nada (sem conteúdo para este tipo de publicação)._
+- **Quando:** todos os dias às 09:00 (só se houver casos)
+- **Onde:** Facebook + Instagram
+- **Imagem:** out/2027-01-01/flighthome.png
+- **Nota:** 1 aviões no registo do dia; 1 com 7700, vistos 2+ vezes e terminados a menos de 15 km de um aeroporto (0 com sinal perdido na aproximação = aterragem não confirmada). Casos militares só entram depois do fim. Percurso no mapa: completo. Fonte: Data by Airplanes.Live (airplanes.live).
+
+![imagem](../out/2027-01-01/flighthome.png)
+
+```
+✈️ Emergency landings · 1 Jan 2027
+
+• RYR2975 (Boeing 737-800) squawked 7700 and landed at 13:02 UTC in Manchester (MAN)
+
+Squawk 7700 asks air traffic control for priority — for medical, technical or precautionary reasons. We don't know the cause of each case.
+
+🇵🇹 Aterragens de emergência · 1 jan
+• RYR2975 (B738) declarou 7700 e aterrou às 13:02 UTC em Manchester (MAN)
+O código 7700 pede prioridade ao controlo aéreo — por razões médicas, técnicas ou por precaução. Não sabemos a causa de cada caso.
+
+Follow flights live · Segue os voos ao vivo: flighthome.app (link in bio)
+Data by Airplanes.Live (airplanes.live).
+
+#FlightHome #aviation #avgeek #squawk7700
+```
