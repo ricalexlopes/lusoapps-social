@@ -1,5 +1,4 @@
-2027-01-01T14:58:39+00:00
+2027-01-01T16:40:03+00:00
 day 2027-01-01 7700 landed: ['RYR2975']
-trace 4ca850 from flighthome 528 points
 day 2026-12-31 7700 landed: ['1453']
-collect: 1 new tracks
+collect: 0 new tracks
