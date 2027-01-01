@@ -1,60 +1,54 @@
 {
  "brand": "flighthome",
- "image": "out/delays/2027-01-01_0738_map.png",
+ "image": "out/delays/2027-01-01_1348_map.png",
  "images": [
-  "out/delays/2027-01-01_0738_map.png",
-  "out/delays/2027-01-01_0738.png"
+  "out/delays/2027-01-01_1348_map.png",
+  "out/delays/2027-01-01_1348.png"
  ],
- "text": "Airport delays right now ✈️⏱️\n• Sapporo (CTS): departures +53 min typical — weather at the airport: snow\n• Tokyo Haneda (HND): departures +39 min typical, 6 cancelled — weather at the airport: strong wind (46 kt)\n• Manila (MNL): departures +38 min typical\n• Bangkok (BKK): departures +31 min typical\n• Seoul Incheon (ICN): departures +23 min typical\nMost on time: Los Angeles (LAX), Hong Kong (HKG), Dublin (DUB), Bengaluru (BLR), Sydney (SYD), Moscow (SVO).\nWeather is part of the story at some of these airports. Check any airport's board and delays live in FlightHome — flighthome.app\n\nAtrasos nos aeroportos neste momento ✈️⏱️\n• Sapporo (CTS): partidas com +53 min de atraso típico — tempo no aeroporto: neve\n• Tokyo Haneda (HND): partidas com +39 min de atraso típico, 6 cancelados — tempo no aeroporto: vento forte (46 nós)\n• Manila (MNL): partidas com +38 min de atraso típico\n• Bangkok (BKK): partidas com +31 min de atraso típico\n• Seoul Incheon (ICN): partidas com +23 min de atraso típico\nMais pontuais: Los Angeles (LAX), Hong Kong (HKG), Dublin (DUB), Bengaluru (BLR), Sydney (SYD), Moscow (SVO).\nO tempo faz parte da história em alguns destes aeroportos. Vê os quadros e atrasos de qualquer aeroporto ao vivo na FlightHome — flighthome.app\n\nDelay data: AeroDataBox · Weather: METAR",
+ "text": "Airport delays right now ✈️⏱️\n• Tokyo Haneda (HND): departures +58 min typical, 2 cancelled\n• Manila (MNL): departures +41 min typical\n• Milan Malpensa (MXP): departures +34 min typical\n• Bangkok (BKK): departures +33 min typical\n• Seoul Incheon (ICN): departures +23 min typical\nMost on time: Frankfurt (FRA), Rome (FCO), Orlando (MCO), Dallas/Fort Worth (DFW), Copenhagen (CPH), Hong Kong (HKG).\nNo significant weather at the most delayed airports — knock-on delays travel through the network. Check any airport's board and delays live in FlightHome — flighthome.app\n\nAtrasos nos aeroportos neste momento ✈️⏱️\n• Tokyo Haneda (HND): partidas com +58 min de atraso típico, 2 cancelados\n• Manila (MNL): partidas com +41 min de atraso típico\n• Milan Malpensa (MXP): partidas com +34 min de atraso típico\n• Bangkok (BKK): partidas com +33 min de atraso típico\n• Seoul Incheon (ICN): partidas com +23 min de atraso típico\nMais pontuais: Frankfurt (FRA), Rome (FCO), Orlando (MCO), Dallas/Fort Worth (DFW), Copenhagen (CPH), Hong Kong (HKG).\nSem mau tempo relevante nos aeroportos com mais atrasos — os atrasos propagam-se pela rede. Vê os quadros e atrasos de qualquer aeroporto ao vivo na FlightHome — flighthome.app\n\nDelay data: AeroDataBox · Weather: METAR",
  "data": {
-  "utc": "2027-01-01T07:38+00:00",
+  "utc": "2027-01-01T13:48+00:00",
   "min_flights": 40,
   "worst": [
    {
-    "icao": "RJCC",
-    "n": 47,
-    "med": 53,
-    "cx": 0,
-    "amed": 53,
-    "idx": 2.9,
-    "wx": [
-     "snow",
-     "neve"
-    ]
-   },
-   {
     "icao": "RJTT",
-    "n": 65,
-    "med": 39,
-    "cx": 6,
-    "amed": 37,
-    "idx": 2.3,
-    "wx": [
-     "strong wind (46 kt)",
-     "vento forte (46 nós)"
-    ]
+    "n": 42,
+    "med": 58,
+    "cx": 2,
+    "amed": 61,
+    "idx": 3.3,
+    "wx": null
    },
    {
     "icao": "RPLL",
-    "n": 56,
-    "med": 38,
+    "n": 58,
+    "med": 41,
     "cx": 0,
-    "amed": -12,
-    "idx": 2.1,
+    "amed": -9,
+    "idx": 2.3,
+    "wx": null
+   },
+   {
+    "icao": "LIMC",
+    "n": 44,
+    "med": 34,
+    "cx": 0,
+    "amed": -3,
+    "idx": 1.9,
     "wx": null
    },
    {
     "icao": "VTBS",
     "n": 75,
-    "med": 31,
+    "med": 33,
     "cx": 0,
-    "amed": -2,
-    "idx": 1.8,
+    "amed": 13,
+    "idx": 1.9,
     "wx": null
    },
    {
     "icao": "RKSI",
-    "n": 60,
+    "n": 68,
     "med": 23,
     "cx": 0,
     "amed": -3,
@@ -64,54 +58,54 @@
   ],
   "best": [
    {
-    "icao": "KLAX",
-    "n": 79,
-    "med": 0,
-    "cx": 0,
-    "amed": 28,
-    "idx": 0
-   },
-   {
-    "icao": "VHHH",
-    "n": 56,
-    "med": 0,
-    "cx": 0,
-    "amed": -4,
-    "idx": 0
-   },
-   {
-    "icao": "EIDW",
-    "n": 55,
+    "icao": "EDDF",
+    "n": 69,
     "med": 0,
     "cx": 0,
     "amed": 0,
     "idx": 0
    },
    {
-    "icao": "VOBL",
-    "n": 53,
+    "icao": "LIRF",
+    "n": 67,
     "med": 0,
     "cx": 0,
-    "amed": -7,
+    "amed": -5,
     "idx": 0
    },
    {
-    "icao": "YSSY",
-    "n": 44,
+    "icao": "KMCO",
+    "n": 67,
     "med": 0,
     "cx": 0,
-    "amed": -3,
+    "amed": -19,
     "idx": 0
    },
    {
-    "icao": "UUEE",
-    "n": 42,
+    "icao": "KDFW",
+    "n": 65,
     "med": 0,
     "cx": 0,
-    "amed": -14,
+    "amed": -19,
+    "idx": 0
+   },
+   {
+    "icao": "EKCH",
+    "n": 58,
+    "med": 0,
+    "cx": 0,
+    "amed": 0,
+    "idx": 0
+   },
+   {
+    "icao": "VHHH",
+    "n": 51,
+    "med": 0,
+    "cx": 0,
+    "amed": 9,
     "idx": 0
    }
   ],
-  "busy_airports": 29
+  "busy_airports": 43
  }
 }
