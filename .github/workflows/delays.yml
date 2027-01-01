@@ -32,7 +32,7 @@ jobs:
         run: |
           git config user.name "lusoapps-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          for f in out/delays examples/delays-latest.json examples/delays-latest.md examples/delays-state.json approved; do [ -e "$f" ] && git add "$f"; done; true
+          for f in out/delays examples/delays-latest.json examples/delays-latest.md examples/delays-state.json approved; do [ -e "$f" ] && git add -A "$f"; done; true
           git diff --cached --quiet || (git commit -q -m "FlightHome delays" && git pull --rebase -q && git push -q)
       - name: publish (only posts queued in approved/)
         env:

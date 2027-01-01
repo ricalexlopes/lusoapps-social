@@ -267,7 +267,25 @@ def bad_day(rows):
     many = [r for r in rows if r["med"] >= 45]
     return bool(big) or len(many) >= 3
 
+def prune_drafts(days=7):
+    """(1/01/2027, Ricardo) AeroDataBox terms: keep their data at most 7 days. Images of posts that were
+    published stay (they are delivered posts); unpublished drafts older than 7 days are deleted."""
+    import glob, re
+    keep = set()
+    for f in glob.glob(os.path.join(ROOT, "approved", "delays-*.json")):
+        try: keep.update(re.findall(r"out/delays/[\w.-]+\.png", open(f).read()))
+        except OSError: pass
+    now = datetime.now(timezone.utc)
+    for f in glob.glob(os.path.join(ROOT, "out", "delays", "*.png")):
+        rel = os.path.relpath(f, ROOT).replace(os.sep, "/")
+        m = re.match(r"(\d{4}-\d{2}-\d{2})_(\d{4})", os.path.basename(f))
+        if not m or rel in keep or rel.replace("_map.png", ".png") in keep: continue
+        t = datetime.strptime(m.group(1) + m.group(2), "%Y-%m-%d%H%M").replace(tzinfo=timezone.utc)
+        if (now - t).days >= days:
+            os.remove(f); print("deleted old draft", rel)
+
 def auto(kind):
+    prune_drafts()
     st = json.load(open(STATE)) if os.path.exists(STATE) else {}
     now = datetime.now(timezone.utc)
     last = datetime.fromisoformat(st["last"]) if st.get("last") else None
