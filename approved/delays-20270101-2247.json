@@ -1,0 +1,9 @@
+{
+ "brand": "flighthome",
+ "image": "out/delays/2027-01-01_2247_map.png",
+ "images": [
+  "out/delays/2027-01-01_2247_map.png",
+  "out/delays/2027-01-01_2247.png"
+ ],
+ "text": "Airport delays right now ✈️⏱️\n• London Heathrow (LHR): departures +48 min typical\n• Paris CDG (CDG): departures +40 min typical\n• Madrid (MAD): departures +20 min typical\n• Manila (MNL): departures +19 min typical\n• Cancún (CUN): departures +19 min typical\nMost on time: Los Angeles (LAX), Las Vegas (LAS), Fort Lauderdale (FLL), Philadelphia (PHL), Salt Lake City (SLC), New York LaGuardia (LGA).\nNo significant weather at the most delayed airports — knock-on delays travel through the network. Check any airport's board and delays live in FlightHome — flighthome.app\n\nAtrasos nos aeroportos neste momento ✈️⏱️\n• London Heathrow (LHR): partidas com +48 min de atraso típico\n• Paris CDG (CDG): partidas com +40 min de atraso típico\n• Madrid (MAD): partidas com +20 min de atraso típico\n• Manila (MNL): partidas com +19 min de atraso típico\n• Cancún (CUN): partidas com +19 min de atraso típico\nMais pontuais: Los Angeles (LAX), Las Vegas (LAS), Fort Lauderdale (FLL), Philadelphia (PHL), Salt Lake City (SLC), New York LaGuardia (LGA).\nSem mau tempo relevante nos aeroportos com mais atrasos — os atrasos propagam-se pela rede. Vê os quadros e atrasos de qualquer aeroporto ao vivo na FlightHome — flighthome.app\n\nDelay data: AeroDataBox · Weather: METAR"
+}
