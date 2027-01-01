@@ -293,7 +293,7 @@ def auto(kind):
     res = main()
     if not isinstance(res, dict):
         print("no draft"); return 0
-    if len(res["rows"]) < 50:
+    if len(res["rows"]) < 20:  # (1/01/2027, Ricardo: "Baixa para 20 aeroportos") was 50: never reached, so no post went out
         print("too few airports in the data — not posting"); return 0
     if kind == "scheduled":
         go = hours >= 12
