@@ -12,7 +12,10 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
+      # (2/01/2027) always the newest main, not the commit that started the run: a run waiting in the queue did not see the
+      # results of the run before it and published the same posts again (08:02 and 08:03)
       - uses: actions/checkout@v4
+        with: { ref: main }
       - uses: actions/setup-python@v5
         with: { python-version: "3.12" }
       - name: Publish approved posts
