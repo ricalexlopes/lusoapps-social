@@ -1,27 +1,27 @@
-# Delays draft 2 Jan 2027, 07:07 UTC
+# Delays draft 2 Jan 2027, 16:36 UTC
 
-![](../out/delays/2027-01-02_0707_map.png)
+![](../out/delays/2027-01-02_1636_map.png)
 
-![](../out/delays/2027-01-02_0707.png)
+![](../out/delays/2027-01-02_1636.png)
 
 ```
 Airport delays right now ✈️⏱️
-• San Diego (SAN): departures +97 min typical
-• Dubai (DXB): departures +93 min typical, 22 cancelled
-• Tokyo Haneda (HND): departures +48 min typical, 7 cancelled
-• Dallas/Fort Worth (DFW): departures +43 min typical
-• Bangkok (BKK): departures +35 min typical
-Most on time: Doha (DOH), Hong Kong (HKG), Madrid (MAD), Barcelona (BCN), Singapore (SIN), Bengaluru (BLR).
-No significant weather at the most delayed airports — knock-on delays travel through the network. Check any airport's board and delays live in FlightHome — flighthome.app
+• Manchester (MAN): departures +55 min typical, 1 cancelled — weather at the airport: fog, visibility 600 m
+• Manila (MNL): departures +33 min typical
+• London Gatwick (LGW): departures +30 min typical
+• Bangkok (BKK): departures +29 min typical
+• London Heathrow (LHR): departures +26 min typical, 2 cancelled
+Most on time: Los Angeles (LAX), Salt Lake City (SLC), San Francisco (SFO), Dublin (DUB), Tampa (TPA), New York LaGuardia (LGA).
+Weather is part of the story at some of these airports. Check any airport's board and delays live in FlightHome — flighthome.app
 
 Atrasos nos aeroportos neste momento ✈️⏱️
-• San Diego (SAN): partidas com +97 min de atraso típico
-• Dubai (DXB): partidas com +93 min de atraso típico, 22 cancelados
-• Tokyo Haneda (HND): partidas com +48 min de atraso típico, 7 cancelados
-• Dallas/Fort Worth (DFW): partidas com +43 min de atraso típico
-• Bangkok (BKK): partidas com +35 min de atraso típico
-Mais pontuais: Doha (DOH), Hong Kong (HKG), Madrid (MAD), Barcelona (BCN), Singapore (SIN), Bengaluru (BLR).
-Sem mau tempo relevante nos aeroportos com mais atrasos — os atrasos propagam-se pela rede. Vê os quadros e atrasos de qualquer aeroporto ao vivo na FlightHome — flighthome.app
+• Manchester (MAN): partidas com +55 min de atraso típico, 1 cancelados — tempo no aeroporto: nevoeiro, visibilidade 600 m
+• Manila (MNL): partidas com +33 min de atraso típico
+• London Gatwick (LGW): partidas com +30 min de atraso típico
+• Bangkok (BKK): partidas com +29 min de atraso típico
+• London Heathrow (LHR): partidas com +26 min de atraso típico, 2 cancelados
+Mais pontuais: Los Angeles (LAX), Salt Lake City (SLC), San Francisco (SFO), Dublin (DUB), Tampa (TPA), New York LaGuardia (LGA).
+O tempo faz parte da história em alguns destes aeroportos. Vê os quadros e atrasos de qualquer aeroporto ao vivo na FlightHome — flighthome.app
 
 Delay data: AeroDataBox · Weather: METAR
 ```

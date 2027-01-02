@@ -1,111 +1,114 @@
 {
  "brand": "flighthome",
- "image": "out/delays/2027-01-02_0707_map.png",
+ "image": "out/delays/2027-01-02_1636_map.png",
  "images": [
-  "out/delays/2027-01-02_0707_map.png",
-  "out/delays/2027-01-02_0707.png"
+  "out/delays/2027-01-02_1636_map.png",
+  "out/delays/2027-01-02_1636.png"
  ],
- "text": "Airport delays right now ✈️⏱️\n• San Diego (SAN): departures +97 min typical\n• Dubai (DXB): departures +93 min typical, 22 cancelled\n• Tokyo Haneda (HND): departures +48 min typical, 7 cancelled\n• Dallas/Fort Worth (DFW): departures +43 min typical\n• Bangkok (BKK): departures +35 min typical\nMost on time: Doha (DOH), Hong Kong (HKG), Madrid (MAD), Barcelona (BCN), Singapore (SIN), Bengaluru (BLR).\nNo significant weather at the most delayed airports — knock-on delays travel through the network. Check any airport's board and delays live in FlightHome — flighthome.app\n\nAtrasos nos aeroportos neste momento ✈️⏱️\n• San Diego (SAN): partidas com +97 min de atraso típico\n• Dubai (DXB): partidas com +93 min de atraso típico, 22 cancelados\n• Tokyo Haneda (HND): partidas com +48 min de atraso típico, 7 cancelados\n• Dallas/Fort Worth (DFW): partidas com +43 min de atraso típico\n• Bangkok (BKK): partidas com +35 min de atraso típico\nMais pontuais: Doha (DOH), Hong Kong (HKG), Madrid (MAD), Barcelona (BCN), Singapore (SIN), Bengaluru (BLR).\nSem mau tempo relevante nos aeroportos com mais atrasos — os atrasos propagam-se pela rede. Vê os quadros e atrasos de qualquer aeroporto ao vivo na FlightHome — flighthome.app\n\nDelay data: AeroDataBox · Weather: METAR",
+ "text": "Airport delays right now ✈️⏱️\n• Manchester (MAN): departures +55 min typical, 1 cancelled — weather at the airport: fog, visibility 600 m\n• Manila (MNL): departures +33 min typical\n• London Gatwick (LGW): departures +30 min typical\n• Bangkok (BKK): departures +29 min typical\n• London Heathrow (LHR): departures +26 min typical, 2 cancelled\nMost on time: Los Angeles (LAX), Salt Lake City (SLC), San Francisco (SFO), Dublin (DUB), Tampa (TPA), New York LaGuardia (LGA).\nWeather is part of the story at some of these airports. Check any airport's board and delays live in FlightHome — flighthome.app\n\nAtrasos nos aeroportos neste momento ✈️⏱️\n• Manchester (MAN): partidas com +55 min de atraso típico, 1 cancelados — tempo no aeroporto: nevoeiro, visibilidade 600 m\n• Manila (MNL): partidas com +33 min de atraso típico\n• London Gatwick (LGW): partidas com +30 min de atraso típico\n• Bangkok (BKK): partidas com +29 min de atraso típico\n• London Heathrow (LHR): partidas com +26 min de atraso típico, 2 cancelados\nMais pontuais: Los Angeles (LAX), Salt Lake City (SLC), San Francisco (SFO), Dublin (DUB), Tampa (TPA), New York LaGuardia (LGA).\nO tempo faz parte da história em alguns destes aeroportos. Vê os quadros e atrasos de qualquer aeroporto ao vivo na FlightHome — flighthome.app\n\nDelay data: AeroDataBox · Weather: METAR",
  "data": {
-  "utc": "2027-01-02T07:07+00:00",
+  "utc": "2027-01-02T16:36+00:00",
   "min_flights": 40,
   "worst": [
    {
-    "icao": "KSAN",
+    "icao": "EGCC",
     "n": 45,
-    "med": 97,
+    "med": 55,
+    "cx": 1,
+    "amed": 111,
+    "idx": 3.1,
+    "wx": [
+     "fog, visibility 600 m",
+     "nevoeiro, visibilidade 600 m"
+    ]
+   },
+   {
+    "icao": "RPLL",
+    "n": 40,
+    "med": 33,
     "cx": 0,
-    "amed": 155,
-    "idx": 5,
+    "amed": null,
+    "idx": 1.8,
     "wx": null
    },
    {
-    "icao": "OMDB",
-    "n": 69,
-    "med": 93,
-    "cx": 22,
-    "amed": 53,
-    "idx": 5,
-    "wx": null
-   },
-   {
-    "icao": "RJTT",
-    "n": 78,
-    "med": 48,
-    "cx": 7,
-    "amed": 27,
-    "idx": 2.9,
-    "wx": null
-   },
-   {
-    "icao": "KDFW",
-    "n": 63,
-    "med": 43,
+    "icao": "EGKK",
+    "n": 53,
+    "med": 30,
     "cx": 0,
-    "amed": 26,
-    "idx": 2.4,
+    "amed": 0,
+    "idx": 1.7,
     "wx": null
    },
    {
     "icao": "VTBS",
-    "n": 81,
-    "med": 35,
+    "n": 48,
+    "med": 29,
     "cx": 0,
-    "amed": 0,
-    "idx": 2,
+    "amed": 17,
+    "idx": 1.6,
+    "wx": null
+   },
+   {
+    "icao": "EGLL",
+    "n": 96,
+    "med": 26,
+    "cx": 2,
+    "amed": 9,
+    "idx": 1.5,
     "wx": null
    }
   ],
   "best": [
    {
-    "icao": "OTHH",
-    "n": 89,
+    "icao": "KLAX",
+    "n": 90,
     "med": 0,
     "cx": 0,
-    "amed": 0,
+    "amed": -5,
     "idx": 0
    },
    {
-    "icao": "VHHH",
-    "n": 58,
+    "icao": "KSLC",
+    "n": 62,
     "med": 0,
     "cx": 0,
-    "amed": -4,
+    "amed": -6,
     "idx": 0
    },
    {
-    "icao": "LEMD",
-    "n": 55,
-    "med": 0,
+    "icao": "KSFO",
+    "n": 53,
+    "med": -3,
     "cx": 0,
-    "amed": -15,
+    "amed": -11,
     "idx": 0
    },
    {
-    "icao": "LEBL",
-    "n": 54,
-    "med": 0,
-    "cx": 0,
-    "amed": null,
-    "idx": 0
-   },
-   {
-    "icao": "WSSS",
-    "n": 51,
-    "med": 0,
-    "cx": 0,
-    "amed": -9,
-    "idx": 0
-   },
-   {
-    "icao": "VOBL",
+    "icao": "EIDW",
     "n": 43,
     "med": 0,
     "cx": 0,
-    "amed": 0,
+    "amed": 15,
     "idx": 0
+   },
+   {
+    "icao": "KTPA",
+    "n": 47,
+    "med": 2,
+    "cx": 0,
+    "amed": -10,
+    "idx": 0.1
+   },
+   {
+    "icao": "KLGA",
+    "n": 66,
+    "med": 3,
+    "cx": 0,
+    "amed": -4,
+    "idx": 0.2
    }
   ],
-  "busy_airports": 30
+  "busy_airports": 48
  }
 }
