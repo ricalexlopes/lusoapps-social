@@ -1,0 +1,30 @@
+# (2/01/2027, Ricardo: "Sim apaga os duplicados") delete given FlightHome post ids (Facebook posts, and Instagram media if the API allows it).
+# Manual only; prints the result for each id, never the key.
+name: delete-posts
+on:
+  workflow_dispatch:
+    inputs:
+      fb: { description: "Facebook post ids, comma separated", default: "" }
+      ig: { description: "Instagram media ids, comma separated", default: "" }
+jobs:
+  delete:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Delete
+        env:
+          T: ${{ secrets.FB_TOKEN_FLIGHTHOME }}
+          FB: ${{ github.event.inputs.fb }}
+          IG: ${{ github.event.inputs.ig }}
+        run: |
+          python3 - <<'PY'
+          import os, json, urllib.request, urllib.parse, urllib.error
+          T=os.environ["T"]
+          def d(i):
+              req=urllib.request.Request("https://graph.facebook.com/v21.0/"+i+"?"+urllib.parse.urlencode({"access_token":T}),method="DELETE")
+              try:
+                  with urllib.request.urlopen(req,timeout=60) as r: return r.read().decode()[:200]
+              except urllib.error.HTTPError as e: return "ERROR %s %s"%(e.code, e.read().decode()[:300])
+          for k in ("FB","IG"):
+              for i in [x.strip() for x in os.environ[k].split(",") if x.strip()]:
+                  print(k, i, "->", d(i))
+          PY
