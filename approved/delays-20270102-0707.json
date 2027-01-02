@@ -1,0 +1,9 @@
+{
+ "brand": "flighthome",
+ "image": "out/delays/2027-01-02_0707_map.png",
+ "images": [
+  "out/delays/2027-01-02_0707_map.png",
+  "out/delays/2027-01-02_0707.png"
+ ],
+ "text": "Airport delays right now ✈️⏱️\n• San Diego (SAN): departures +97 min typical\n• Dubai (DXB): departures +93 min typical, 22 cancelled\n• Tokyo Haneda (HND): departures +48 min typical, 7 cancelled\n• Dallas/Fort Worth (DFW): departures +43 min typical\n• Bangkok (BKK): departures +35 min typical\nMost on time: Doha (DOH), Hong Kong (HKG), Madrid (MAD), Barcelona (BCN), Singapore (SIN), Bengaluru (BLR).\nNo significant weather at the most delayed airports — knock-on delays travel through the network. Check any airport's board and delays live in FlightHome — flighthome.app\n\nAtrasos nos aeroportos neste momento ✈️⏱️\n• San Diego (SAN): partidas com +97 min de atraso típico\n• Dubai (DXB): partidas com +93 min de atraso típico, 22 cancelados\n• Tokyo Haneda (HND): partidas com +48 min de atraso típico, 7 cancelados\n• Dallas/Fort Worth (DFW): partidas com +43 min de atraso típico\n• Bangkok (BKK): partidas com +35 min de atraso típico\nMais pontuais: Doha (DOH), Hong Kong (HKG), Madrid (MAD), Barcelona (BCN), Singapore (SIN), Bengaluru (BLR).\nSem mau tempo relevante nos aeroportos com mais atrasos — os atrasos propagam-se pela rede. Vê os quadros e atrasos de qualquer aeroporto ao vivo na FlightHome — flighthome.app\n\nDelay data: AeroDataBox · Weather: METAR"
+}
